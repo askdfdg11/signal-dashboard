@@ -11,6 +11,15 @@
       "count": 45
     },
     {
+      "date": "2026-12-04",
+      "slot": "morning",
+      "slot_label": "아침",
+      "scheduled_at": "2026-12-04T08:00:00+09:00",
+      "collected_at": "2026-12-04T20:27:23+09:00",
+      "file": "data/headline-archive/2026-12-04/morning.json",
+      "count": 48
+    },
+    {
       "date": "2026-12-03",
       "slot": "morning",
       "slot_label": "아침",
