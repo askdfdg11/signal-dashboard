@@ -2,6 +2,15 @@
   "version": 1,
   "snapshots": [
     {
+      "date": "2026-12-06",
+      "slot": "morning",
+      "slot_label": "아침",
+      "scheduled_at": "2026-12-06T08:00:00+09:00",
+      "collected_at": "2026-12-06T12:43:24+09:00",
+      "file": "data/headline-archive/2026-12-06/morning.json",
+      "count": 45
+    },
+    {
       "date": "2026-12-05",
       "slot": "noon",
       "slot_label": "점심",
