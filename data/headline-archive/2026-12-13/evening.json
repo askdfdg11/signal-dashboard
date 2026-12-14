@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "slot": "evening",
+  "slot_label": "저녁",
+  "scheduled_at": "2026-12-13T20:00:00+09:00",
+  "collected_at": "2026-12-14T11:17:15+09:00",
+  "verification": "headline_only",
+  "articles": [
+    {
+      "title": "[속보] 李대통령 \"한국 주식시장 여전히 저평가…지금이 가장 저렴\" - 경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YUmo1YlVYaE5UeVQ0eFFTbHV3Q1BZWlZ3VVF1TmhGdXhTZmVwcmg1Vm5yd1Awc2NUQjdFYXgwYWxIanlrOEliZnR1UGtQU1lERHFLZ2g3OVBYRGM?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "경기일보",
+      "published_at": "2026-12-14T09:49:53+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "코스피 1%대 반등하며 5100선 회복…코스닥도 2%대 상승 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jVmY3dVl4bF93TGJBeTZtLXU1SzhpTTl4cFNYeVNIMGg3SW0tOFJxeWV0QXp4U0wtLU9RR0NWd00xMENWQ2tMOXc5ZjlETjNHOElaVWhXbDdPUW9RV1BHVGd0XzFLMUpzbG5MYmdnaw?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "전남일보|진일보",
+      "published_at": "2026-12-14T09:08:37+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "국제유가 급락·美기술주 반등에 코스피 5160선 회복 … 코스닥은 3%대 급등 - 뉴데일리 경제",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoWnJjcU14WW43NjRMWGNCMlNsOFJkZ1o2RktDbVRMdmRTTUxoSU1CRUtpcUpLaGNReFBfM2hnZDZUV2RMM0tuNmhvdzlVWHhzTWVZVml1akc5U18wTFNYTUtTS3hTcVlEZHB5TnZCczNQc19IN3FvT3VaWdIBgAFBVV95cUxNZERzMzVGUUJCR1BGUHpkVXNaUEdLMEF1eGcxUkVFR0ZZUW5QY0paTEpyNDZxZjBxM0tHR2QySkQ3VC1ueGdCN3ZNY0RTZnF0anYxd2pzNHVIQUNnZHkxSkpXV1RYWHNrcU4zeG5hZ2RrRjRGTml0cTAtSWRQUGg5VA?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "뉴데일리 경제",
+      "published_at": "2026-12-14T10:17:23+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "코스피, 美 반도체주 강세에 2%대 반등…5200선 눈앞 - 녹색경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IV09ZZTBzSU5aekR1V1BfbUtkbE5NY1U5ZDk4ZHE1QlRGT05TY3hIczFPOXFaZlEwbS05VzFfbEREcTBBT0RWeXlLN1JxSlM5aHlGdnJEWVpYbm9qUUJGSU92WTg3WjQ?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "녹색경제신문",
+      "published_at": "2026-12-14T09:33:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "\"연말 코스닥, 코스피와 격차 좁힐 전망\"…로봇·반도체 주목 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01ZUNTRm16SENtSGU1d1ZDdXhLQ3A5OFNESDhFdk9YWDE5THdNaFZBN05EVjJWSXJNRlRVNGdMUVBDRjd0ekgyOVdnMW1HWlBlc2JFd21TdTVQZw?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "한국경제",
+      "published_at": "2026-12-14T08:04:54+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[AI MY 증시전망] 美 반도체주 반등에 코스피 상승 출발 전망 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SQ1VwSEpobTkwd29tTFRDaDBCWl9kdDRtTE9pWGRmQ1d6Qkw1NG9mdnNzNDZvbXc2Y25lS2dBZkNiWXV1VmpzbHBkazZZYmN2Q1d6S0FHaWcxVTFf?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "뉴스핌",
+      "published_at": "2026-12-14T08:12:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "코스피, 美 기술주 반등·유가 급락에 5140선 회복…항공주 강세 - 산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtaVRNNzIwM01aVXZDckd2RUJORmNrcDdvQWNBT0dfUmhzTl94WTktZ2xJUVBPdWVEbVpVOUV6WUNfYzU3MDJ0X3NWVjhGQjFtU1pDT0lZd1cwbUlnQUgtcXVoa2RWVUlLRnZXcEJYVWLSAXRBVV95cUxPdVZJUEpQRV9iYi1iVzc1WHRNSDhkUlNibERhS0E3VnA2NXhEd2VxMHJKWWN3TDE3VXFmdXQ5X3FrR1oxVEJSbUxFQnJZTWN4a2l4d0hIdXluaThMZ1kzUjhtQ2IxUF9LZ2V6WGRxYnZtS0tlcA?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "산경투데이",
+      "published_at": "2026-12-14T09:40:48+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[장중시황] 코스피, 기관 매수세에 2%대 상승…코스닥도 3%대 강세 - 브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0UGFYaTJtUzRIMVJUV1gtTjdwQzVrMnhUMWFCeUtmYXF2cG9BVTN0dTU2UUdCR0J4RXRJYTA3VkVaNm4tRDl5bzNMN3J0OHF2dFFrVnY2ZWlaZw?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "브릿지경제",
+      "published_at": "2026-12-14T10:31:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[오늘증시] 美 반도체 훈풍에 코스피 반등…마이크론 실적 '분수령' - 오늘경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LRloxR01wUWpwcE00Q3dwOFNwM1g5ZHBoUm9JOURacUhKRm9RazB6RXJFVW5LbHJ1dkg5a3ktY2g5ZUJuOUZmd002alRBci1HVDFvZ19jeG0xSGJXWHdUVkpLeDdLelZTZC10SmV4RWpPRWM?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "오늘경제",
+      "published_at": "2026-12-14T10:36:30+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "\"AI 거품은 주가 아닌 실적 기대에\"…韓·대만 증시부양책 역부족 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91STJSdWhPRzB2OTAzR1otbWlrNDFxR2VReUJOeXF2MzFwWFd3SjhDaDV6eUw5LVRHdXFLNV9YM2prWHlkZ1BkWG52ZHppWk14S0RudGZnUWxPNE5sTExNb3lOMTJ0eWM?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "뉴스1",
+      "published_at": "2026-12-14T10:22:07+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[속보] 코스피 1.95% 오른 5163.16 출발…코스닥도 2%대 상승 - OBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00N1JyRDczNVJINXdFR0hmX2RzUEVfcFZZMWg3NHBHWHNhMExwdURGdGgwT0JzU1FIbzM0S1hVMUVYQXZ6Q1RlZ01RaFJYVVJRVXR1RU85aTA0UXh2UVBKVDAzVDVWX3ZBS2c?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "OBC 뉴스",
+      "published_at": "2026-12-14T09:29:42+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[오늘 증시 전망] 코스피 5,000선 시험대…미국 반도체주 반등에 14일 증시 방향 주목 - 업코리아",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yenNkenBDWGlOVFo1dlk3dlQyZmlDQVVzMVR0SXAxLUotbWhUdGNrNzJjR2NoVW5IWnZ5dHV5b1NUZ0pPV1RVeEhWalZrOFZPVXJWVjZTWHUzd0VVT0RKN3B0SVh6czVQZDdZTjdn?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "업코리아",
+      "published_at": "2026-12-14T08:20:31+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "美 이어 유럽·영국·일본도 금리 인상 예고…세계경제 다시 긴축의 시대로 - 지이코노미",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUTVZaeXVTd3hsSnVEZ1RWMzhhTF9OU1prUFAxX1ZjZWxuQmVOdmR3ZGY0U1Q0Qk9zdEs3RjRtRGdGdFVtYWIwS296MHppS0JLLVRVWXF2OW51TmtnLWM1TEtBMkJUcWM?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "지이코노미",
+      "published_at": "2026-12-14T06:11:13+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "유가·AI 전력 수요가 부른 재긴축…국내 증시에서 살아남을 업종은? - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54X1NTM1F1SWl5N0ZoSDR3dnlYSWNDUGl0WTQ3Zmx0Ti1qbGUwQVRpakFZcXRBdkZQTnZSQnZwYnppOVYyNzI4SUNmY3R1N0RVb0NVV011MW9rUWZXY2pKZkMwMFI3b21yU25icXJaY1FvbXBxbll30gF3QVVfeXFMTnhfU1MzUXVJaXk3RmhINHd2eVhJY0NQaXRZNDdmbHROLWpsZTBBVGlqQVlxdEF2RlBOdlJCdnBiemk5VjI3MjhJQ2ZjdHU3RFVvQ1VXTXUxb2tRZldjakpmQzAwUjdvbXJTbmJxclpjUW9tcHFuWXc?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "핀포인트뉴스",
+      "published_at": "2026-12-14T09:52:06+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[정순원의 늘어진 지혜] 평균의 함정, 정책의 함정 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5DZ3pmWGJUejRLa0ZfQVRMaDZaRmZ6S0lLU0ZielQweDV1MGpCV0lNSUtfc0xadlh5am05b3BlM0JmTTJUX1E?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "매일경제",
+      "published_at": "2026-12-14T07:27:05+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "원·달러 환율 하루 새 7.2원 올라 1,326원…달러 강세에 원화 약세 - https://www.didimkorea.net/",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtVzRTTV9EVWhuSFRlMFR2YWhHSGxScndfMFJJcWl5ZVZJaFQya2JSUzJVRmFsQkdfQ01BQTA5NTFQQVgtcjRXZWQtVGx3Nm8?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "https://www.didimkorea.net/",
+      "published_at": "2026-12-14T09:15:46+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[주간환율전망] 주요국 금리 결정·AI 실적 '변수'···1320대 등락 - 서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kMUlCb0pUb250bEQtQXhxQ09UYk1QYXp1REpvR2tMQmJVSWNTc3BLY2pRaDJvZU0xemdrZy1ZT3ItU2ZIeTFtQk5iU1FMRGZBbXVyU01GYVFoZ01mUWtDNTU1VUVXV2QwSFE?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-13T14:00:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "오늘(12월 14일) 미국 달러 환율: 중요한 금리 결정들을 앞두고 미국 달러는 상승세를 유지하고 있습니다. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmQ4YVNhamVHcTJSeDM5dlEtaWZyWDdyNC1kanZrVVpZZXpGOVV4WmYyYWNpTnpYcWZBcVhJWDU0WGdZMWNST3ZZVXhQQThnVmhqZk9BaDBDamNYXzlKNzdCV2kxYnhIc1UwZ09ZV2RENmtoQ01rUEVScnM2R2k2a0V0U05TNUdtaUdRdkZTd3RFWThyM1ZpNENVRENDRmNvU0V4WWVLcEhiVllleVkwT3o4c29yM0J3?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-14T10:25:33+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[증시 프리즘] 美 생산자물가·주요국 통화정책 빅위크 개막…1330원대 원·달러 환율과 외국인 수급 향방은 - 더페어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0YnBGRTM2WHphWUlLUUtzcDhJLS1sbGxTLU1uNkFFRVpZVW0wc0ZEN25mZzdaZ0pYVUVUNWJGb3lYOXhJdlRoT3Brd2Jva20yZVpoOHZpNTFVLVp6MEVGaWNHN0s0UGZjZ1FUUHBvaWLSAXRBVV95cUxQTy1tQXNQM1pOUjFYNmI0ckFOUUNaYWhEemNsWi1fUXdaNHd2MG1uTE95Wng2RG5qTFNUQkQ5dUFFRHRxanJYZmU1SXB1SG5wRVg0clZBeERSWldJM0JLSUQ1THJIOXEtU2R4ODN1ZnJWSjlwSA?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "더페어",
+      "published_at": "2026-12-14T00:00:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "\"1500원대 다시 보기 어려울 수도\"…전문가 분석한 환율 전망 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uMENHV3BCTERibHR3a3UyQVN1T1NQMjVpbG90UHFXc2VQRzhhR2EzNlJocVZLLW53bTFXMTFUME1sSjdHdm5KdWUzcU9YUGRfaGMwTDZ4Q0F6VnEtRVNNQtIBeEFVX3lxTFBGcmx5Tnl2aElLd3dhWERkQU9FRFVXZlpBYWpRbXRmTE1iOFBINjhIejhqN1hLWGIxOEk3YjBlWEtLbGJiSS1QLXNYYWFqZW1YS09YQ0dxT3hVVWxyRHdwZEpGcGxzYnYtekJfUi1vbDhTNFBoSE11aw?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "뉴시스",
+      "published_at": "2026-12-13T11:26:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[전규열의 경제포커스] 성장률 3.9%, 우리 집 살림도 성장했을까? - 폴리뉴스 Polinews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNTU1hU1lqUlZuRjNkRFFBdlg1ME9uSU5Bbm5SU0RBcU1FREp1SGMyekc0b09FV09HMHliaVFLQU44MHZyejJJeXZIbU5Gd1ZYenFPeVd4ajFiUUpwMzdaUXhvZ2tpcEdUY0FqbWJ3?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "폴리뉴스 Polinews",
+      "published_at": "2026-12-13T19:49:09+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "美 연준, 기준금리 0.25%p 인상…내년 두 차례 추가 인상 시사 - https://www.thedailyeconomy.kr/",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jT1pXN3RSZ3dHcWQ3NlpuTWE3cHBUNnk3MXZRaUZnUEhBMHBlTUVfWEJaSWNuTVY3ZzZ6Um1Yb2luUWpuMXYtb0h5UVBHNlNsN3d2cXlGTVRGVjFwVHAyYWhzd2xLSldRSFNQU1I2NU4?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "https://www.thedailyeconomy.kr/",
+      "published_at": "2026-12-13T11:59:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[논현광장-박덕배의 금융의 창] ‘정책시험대’ 오른 반도체 주도 성장 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UYmdSZlQ2bWQ4ZTJTbVZ4bEs2MEZ5ZG0yOTJzZWxLWVppaGEyNUd5b0hwQmNtcTFfV2J5UHlydXdJRkNHNTZUOFlfTmd1X2Fic2F0Q3lFTnVKYXVMb0gwa2NGUFJNLS02Tkxj?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "이투데이",
+      "published_at": "2026-12-14T06:00:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "달러 약세 전환에 돈 몰리는 내수·수입주…대한항공·한전 실적 턴어라운드 예고 - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UZTZ4V3lqNFhBMHJ6UzFJb21MZ2Q5Slo4VTFoSjJjVFFwUEZlUS1BS19IRkg2aHNiTVF6RDR6MWMwMUVNWnRQVlJoZVVBWlZHMm9HLTJfcFhVRzJ6cDFoVTFmNjc1M1B0a0g2UFZqUW96bWhWNXE00gF3QVVfeXFMT1RlNnhXeWo0WEEwcnpTMUlvbUxnZDlKWjhVMWhKMmNUUXBQRmVRLUFLX0hGSDZoc2JNUXpENHoxYzAxRU1adFBWUmhlVUFaVkcyb0ctMl9wWFVHMnpwMWhVMWY2NzUzUHRrSDZQVmpRb3ptaFY1cTQ?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "핀포인트뉴스",
+      "published_at": "2026-12-14T00:09:48+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "트럼프, G20 이후 ‘실무 방문’ 일정 소화… 한미 정상 간 논의 주목 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFBrTzl1ZDJkT2phYkt0aU1XbWlJem1tOWFHTVhsaTNfcFMtLWxmZmc0dkRpVk1HY3ZsVDAwYmh2MkRqZHg0R3N5SG5uMnR0UTh3RXBjazliTHN1UGo2RGtJUk1udU5ZQXBfQTdfQ3lBTG9RX3QzSXdjVXJvM3FDT3RtZlQ?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "조선일보",
+      "published_at": "2026-12-14T05:21:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[뉴스분석] 트럼프 임기 후반 한·미 관계 좌우할 '마이애미 한·미 정상회담' - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkdmJUWE9aYjZVTEhlSElsbWx2NXF6ZloxLV92V0tmSmN1aDBGWG9pVGhRUVRWOHBMMjlhcUpQWF9ZZFdGUW0wNmlEc0VqZGpqbE56N2JSSWllY1l4?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "뉴스핌",
+      "published_at": "2026-12-14T06:10:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "트럼프 \"이재명 대통령 만날 것… 우리는 좋은 관계\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CdEVGNUZjUnlOV2NJVHVjRFN6WUNMSmRSV0M0aTROclBRZWFHeWQ3OGRza0x6WUxYTkJYNFZueUJ2VWJYRk1qS1Awb1k3YXNaTmVJNmFOZl9pam1rNlg3ZDlGSHNyc25yck9wLVlR?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "한국일보",
+      "published_at": "2026-12-14T06:43:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "트럼프 \"이재명 대통령 만날 것\"…핵잠·전작권 등 논의 가능성 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JUUl2WWIxcURXaEVUdGRKM242R1JiSHNrUDAzMXBWeTVSZi11N3RhS29ESWZVNVhIN2JWTWJlRF80MXNIcVRjN0ppaC0xMUhHMlNuSmFrdjRaUQ?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "한국경제",
+      "published_at": "2026-12-14T06:55:29+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "홍익표 \"남북 관계 주도적 역할 찾고 국제사회 협력 이끌어야\" - 더팩트",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xbzBzLUlkOUEzU3RnTDhPNm50ZlZ1SWktMzQ2LXlvczFsSlpGWEtHalJnYzBxZEJMS05sN0xBRWVtUEVOV2EyTE8zNU9MS05fcncxanJrbEjSAVNBVV95cUxNbHZxdUxFWU10NWJ4YXdMcDF4NDFtYmtSZGJhT2tYUU9Zd2kwX19XTzhKb3hfVFo0cWVCby15TXZrN1IzLXhfRkkyVnQ5QUptcWlpRQ?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "더팩트",
+      "published_at": "2026-12-14T10:48:12+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "트럼프 “이재명 대통령 만날 것”…G20 회담 주목 - 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YQVV1d09tczBucV9ua3Z1b1hSUGZDMnFMbFotVzdxM1IzclpFcHc0Z3Q2MVV0VzVId09YdGRMOGxrdVloQkpCV0ltM0xpNGVnZnlUMXl2RXlwZw?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "경북매일",
+      "published_at": "2026-12-14T06:13:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "성일종 의원“대한민국 3축을 흔드는 이재명 정부 반드시 심판해야... 2026년 당원교육 개최” - 서산포스트",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1WDJzYWpNLW5hUWNvLTlfX3dfNkhZaTdVc1NPVjh1ajBNNTYwTXAtUlNGcFNQSHpNYlV6elo0ZkcxZmlNb1JOSEVTR0MzRzBwdHhvci03d3VIajFPZV9IUWZzZVYtUmxUMnNJZTlOVQ?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "서산포스트",
+      "published_at": "2026-12-14T10:04:24+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "트럼프 “李대통령 많이 좋아해…좋은 관계 맺고 있다” - 문화일보",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oRmpkX1liQjNVWDFNX045TTNFZFAwWTNtdk1ha1Y5eldYUi10VGU1Zk5iYUc0RkprRWlTaVFwQnNxNGtCNXJ3bXlwOEpCODY2?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "문화일보",
+      "published_at": "2026-12-14T05:51:54+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "김민석 \"대학가 포함 국민 목소리 듣고 설명할 것\" - 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wU1k5YVFBVzNudkxCdEVwOFNUdGVfSTJaeEVPWTZjTGhSU01UUlBuOTV2bVd6OGFlQXdLLS0teUV0YWVaNEVwUG9iMA?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "아이뉴스24",
+      "published_at": "2026-12-14T10:43:39+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "트럼프 \"이재명 대통령 만날 것\"…G20 계기 한미 정상회담 성사 주목 - 공감신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOZjJBMTd2VUMzZ2pveDgyT1o1NTFzeU1wVTlUMTVmM2l5b3dMOWp3NVRuTVdudnQtMEZmbVZXUWFlczdZQXNBU3NLckF6bUwtam1nOVp4bm02WHdGbUFRbHNRU01XbUNM?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "공감신문",
+      "published_at": "2026-12-14T07:23:42+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "국회, 14일 홍익표 통일장관 후보자 인사청문회 개최 - 데일리굿뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBak40ZGItaWM1WHJNVEMwdGtUbUlYcjdLSmVNNTJNTG1nTzZRQmRjRWxoNkZGTFZJSVNMT3dQTmZiZ0JmZlhwcGhSMUhhZVlqZk5tRFNEa0VFREhTUUxhVl9GbGR2U1hXbVhsStIBcEFVX3lxTE5Qa1M3S0UyOVJISXc2b09fLVpnb2tLZWVyY0h3NnZ6b0xwVWtzRE1LXzlqYVVyNWtxSW5wZzdvcTVWQ19zTE1YMThnVXN6aUtudTM3VXV0SE9NRFdKak5NTDNUdllYbjRnMTcyRDhDOEs?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "데일리굿뉴스",
+      "published_at": "2026-12-14T05:45:21+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "G20 계기 한·미 정상회담 추진…안보협의 돌파구 찾고 한반도 문제 논의 전망 - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DT1lEY2V2Mm1mWU9weWl2dEM2Znp3S202dW9xSkJLNlAwSFc3UHloMDB0THpDVGoyMlhzVEFOVnRMUGRMaUtTMldSNjB2c3lqd2JxM0h3?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "중앙일보",
+      "published_at": "2026-12-13T15:16:58+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "中관영매체, G20 앞두고 '다자주의 수호자' 이미지 부각 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4TmpBUGxzWDFidTRKeElSMDkzMXV6RGtPV0VvanU0bzByanNyOFk4Q0RqQ2FLeUdxemU2OWFFbzZqUWpBaDRqRjU4QVEtTUZGV1NtZVFTQ0J1dlHSAWBBVV95cUxOS3ZHTFNpOXdzc1VObmliLUduZ2c5b05uMnBPV2FVLUdHbTlxZFFEZmFaU3I5VjN1MzhMY3psdWpYWDFHUlJUVl9YUDZDZDBvbUZNYTlkSDZTOUo2MHhTc1g?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "연합뉴스",
+      "published_at": "2026-12-14T10:53:58+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[이슈·영상] G20서 파트너십 정신 강조한 中 시 주석...연설 속 중국 전통문화의 지혜 조명 - 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TR21xU1lHUGZUc0NHbF9kb3djbFk0Y3lPTGhWMktTNmtSVlB1czlGVkJvVkFaRDR6Nmp4SWVaZ1ZmOGdtWXQ4UFdrT3FDZTM1TGhTUUJ5UG1tdWdOazBLQ1hwN1RINk0zSlRN?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "서울뉴스통신",
+      "published_at": "2026-12-14T10:20:45+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "블룸버그가 꼽은 2027년 글로벌 경제 8대 복병 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSHZISDBKNHNmV1Y5UDU2ZHotUXE2MEUzem5pNWx5VDZwa21xVnQ2T2NWZ1lsMXRkeWhrVWtheGgyeGx1QkFNd0tRdWVYTG5LdlhnZzY0d2ZrOGtXZHdfQnJQNklTaEJXWDZmR1RfRUFRLUZhUVNnUlkySW5BZHdfUnJ3?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "글로벌이코노믹",
+      "published_at": "2026-12-14T08:22:19+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "밴스, AI 부의 노동자 공유론 내세워…2028년 대선 앞두고 트럼프 경제 포퓰리즘 계승? - 뉴스로드",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52T21CZTV4dVQ3cFBYSlVRUl9qMU1YT193ZlN5VE0tUWVsU2NUcXhnTkkwUDF4U1lFVnpOU016c09uSHBsWUJHZTdKS0FVbFg2Q3czQUc1QTk1LXYxOEJucTFBd1hpa1F2YktF0gFvQVVfeXFMTXpBR3ZWTWRZaHZnbnNYMU0xUFZoTkRLdWxKUnBOMTNLUmkxdm5vZFNlZGdhaHV6cHIwVjhBbFAxaTQ0YWE2c3lPWExZZF9TNUZRTlJ6ejY0WlNHVkx5eGVVV1Q1amhZOFBFc2xEeGNZ?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "뉴스로드",
+      "published_at": "2026-12-14T08:28:19+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "밴스 부통의 차기 경제 구상…'경제적 애국주의' - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02b2pwLXZrbzdQOFRHU0dfRXdFZWFKRC02TnlnRVhrSTZIWlYyNEhZT2d2eUpFVjhLN0JPc2pRWXpVRkZrOTdHdl8zTFd3VGNaUXFtSzgyTmxRdw?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "파이낸셜뉴스",
+      "published_at": "2026-12-14T08:36:07+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[2026 결산-정치] 윤석열 무기징역·대법원장 탄핵이 1년 갈랐다 - 뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hSFc0SGpJdTZVc0FTaFhpYm9OWURhSHp5OFRIcGZHaFkwYXFjWWJETnJpcVpHSC1neVNNczJINzNIelU2LWlJc3VGY0dxMzRiUFJDdXM0YXAxMjRPVF9tNW5JVkVsOENTaVN5Mm9TZ9IBc0FVX3lxTE1xVWJjUENoZTlNdjJUMnhZYjNxWkNwaEVkLXA3aXRyUlByX3RHV1RYTTRxYWZkRFREeWVGU1NjT2plOXhGUkgySEt1MmxpN2FrS21fMWlKcnFUcG5VSFRGY29LRTJfZmhWUW1vYlBKcDlOc0U?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "뉴스웍스",
+      "published_at": "2026-12-14T08:30:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "박성훈 \"국민 혈세가 정권 쌈짓돈인가\" - 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWWFLa2hoLWt6QUllREJMcW5Kc3hnbS0yNWlIRWJmdkFuMEF0WVRpc0NkNHVJVWNRSjU4bWIyazhCOEU1V3VZYW11TmdVMHJjVE0xT2g3S0pSbnRsRUExZnU3b2lOMV9EaWprbERn?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "국제뉴스",
+      "published_at": "2026-12-14T10:46:26+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "G20｜공동선언 무산 위기…중국·브라질 美 무역문안 반발 - OBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qeGlZY082OUpxVUVWYmEwdlQwU0VXb21vcHNwdzZZZ0htT016dW1LdGM0QzBEZXBrWUlKX2NXRklMWVJaXzhiSmR1bFNwQnNFY3JyQkJMX2lZY09OZ21BMHpObGZzcVZmbkE?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "OBC 뉴스",
+      "published_at": "2026-12-14T10:54:19+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "공동 개발 어떻게 할 것인가? 중국·인도네시아가 관건적 한 걸음 내디뎌 - www.cn-insight.kr",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2R1dtSXlTQkJqUWE3Q0M4TU9fOFNGZC1aNFFXY3lNcDVwX0hVOW1HY1lJc2JYSzl4TGoxWE1YZ3pYT2FIT2tXbTBCM3JSdXpoNjF4cW45Mkhob2M1MGtfSjJkTUJaMmFtZVE?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "www.cn-insight.kr",
+      "published_at": "2026-12-14T07:51:52+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[기고]G20·페루 순방, 국제 협력과 연대를 이끄는 한국 외교 - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTSU5VVTk5MlZDR3d0Z1NGd0p5VVhfU3cwdFZacDhuODNmQWtDbGVlbXZ0MFpBVENObEpBS20zaUM3alB1eWN4cW5jMG9KcUxoSkVOWFZ0ZnVSZw?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "경향신문",
+      "published_at": "2026-12-13T19:50:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "강남구 흡연부스, 국제 디자인상 수상 - 이머니뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSNURqNDdCQkJIWVhfdHdtRm1VelJCNlRITjAwWGdHeTRnbUo0bm5qbnQ0RjhzYW1PYzRQTkUwREhYcU1NOFRIRExEVldHd3F4VlNJR2VTeHdaRzNrTmVuSTEtR3hxb0k5VDNsS0F4cDc?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "이머니뉴스",
+      "published_at": "2026-12-14T08:24:20+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[특징주] 제주항공 등 항공주 '급등'.. 국제유가 4개월 만에 최저 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbFdHZ1RzRmJxR1VIODRRSEJGR1YwNExybUNrRmp2WWFJRUxCVGVEdTJUQWVGUWgweFFyY05qV1dSRVBZNW1UbFUtbzdORV9fbWNaS1N4RFlMMWpXQjRYV2M4UWNmNVZlVXNmQ3ljOVJOLURpbTBrZ2M5bm5PRWZLeXB1QXQ?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "글로벌이코노믹",
+      "published_at": "2026-12-14T10:20:05+09:00",
+      "verification": "headline_only"
+    }
+  ]
+}
