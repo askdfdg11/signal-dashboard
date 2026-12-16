@@ -1,10 +1,10 @@
 {
   "version": 1,
   "date": "2026-12-16",
-  "slot": "noon",
-  "slot_label": "점심",
-  "scheduled_at": "2026-12-16T12:30:00+09:00",
-  "collected_at": "2026-12-16T23:44:33+09:00",
+  "slot": "evening",
+  "slot_label": "저녁",
+  "scheduled_at": "2026-12-16T20:00:00+09:00",
+  "collected_at": "2026-12-17T05:06:45+09:00",
   "verification": "headline_only",
   "articles": [
     {
@@ -17,8 +17,17 @@
       "verification": "headline_only"
     },
     {
+      "title": "[1216마감체크] 코스피, 장중 2%대 하락 딛고 5000선 회복... 코스닥은 하락 - 인포스탁데일리",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtZEd6TllPZExTV0w2bnd0c2lRbjQzZnRfSEpQd2VPUHBvWE56ZkQ5bG9ldGtKQUFCRFBxdU9rS2RaRGlNS1AwQjZ2N29HZlE2NDlBR0c0dV80bU1xbVNONEhaZ21uUzdfZUpSUEVwaHpTRkhhVHc?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "인포스탁데일리",
+      "published_at": "2026-12-16T17:08:27+09:00",
+      "verification": "headline_only"
+    },
+    {
       "title": "[증시 레이더] 코스피 장중 3% 급락 딛고 5,039 회복⋯삼성전자·SK하이닉스 반등 - 포커스온경제",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50eEVRRmdTY25Tb0NSUWZlSVQxSWdJVnloT0w1c2lhWDNoWTZPSW43Z1hKeGZyZEdMSUdUb0dkUnprMkRRdVlDWWJBNHJBQnh4M1haYUROd1VJQXBpNHFn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zMTAtZDJrX2xZVkdIZElSVlFFMmM3QnNuNVlaOFRsUVRLRmpvVzFsWTAzSlpiNFctOGw1X2NSWENLeEZGN0hRU2VMV1R3U1d2Mmt2ckxUb1VGWUZhdW00RA?oc=5",
       "category": "증시",
       "category_id": "stocks",
       "source": "포커스온경제",
@@ -89,30 +98,21 @@
       "verification": "headline_only"
     },
     {
-      "title": "[증시 마감] 코스피 1.78% 내려 5,039.69 마감… 코스닥도 소폭 하락 - CEO Economy",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LWHZYRzJIZ0RITWFlSlRlZGN3NmNraW1VeDZyM1dDNEtrQlZOdWczZy10T2RmcUZ6QlBPYV9LeHpsdnZkOW93YmRqSFZqanA2T3JQRDRlUnAxX1J3VGktZ3A2bw?oc=5",
-      "category": "증시",
-      "category_id": "stocks",
-      "source": "CEO Economy",
-      "published_at": "2026-12-16T20:10:10+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "[증시분석] 코스피 4,800선 추락 뒤 극적 반등…5,000선 지켰지만 불안은 여전 - 강릉뉴스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oc2VMLXpmdWhlRDZ1YW1yYzB2bXp4LUh6WDlack5mU3RBNE9PV2lrSVpYZ2VYNWpkUkpuUWVpRzFqM1MwaTBvaXc0bGVxcGU2VkhqaDlJYjhvVGRRY2FYMnVhZlBFMlZ6T3hVZGpqUQ?oc=5",
-      "category": "증시",
-      "category_id": "stocks",
-      "source": "강릉뉴스",
-      "published_at": "2026-12-16T18:43:01+09:00",
-      "verification": "headline_only"
-    },
-    {
       "title": "4862까지 밀렸던 코스피의 반전…반도체 저가 매수에 5039선 회복 - https://www.theconnectmoney.com/",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqN0VNWjI1SC1pSnVRZEhIZVJVYV9DakRKcjM3NGloemg5dzVnQXpLRmhOa0hQeVlKNXBmTGRmNU5JWUxKMGdnUVpTT2Y2bkg0Um9JWkZiNDFqeE96bWRTbg?oc=5",
       "category": "증시",
       "category_id": "stocks",
       "source": "https://www.theconnectmoney.com/",
       "published_at": "2026-12-16T16:17:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[오전 증시] 2026.12.16｜코스피 급락 딛고 보합권, 코스닥은 1%대 하락 - https://www.standingout.kr/",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQSDFWb3Y3cjlDLUJPSzlEZ1VmTUgyLUhMWnJqWEl6dnhOckdiZHpOb0RFUUlQYkVXNW1hcER0bDc2eFpnYjNRNmRIX2JBekF4MVptQnNsdVBINFVDb3dEQ1hXSzlIUDlIQ053?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "https://www.standingout.kr/",
+      "published_at": "2026-12-16T12:08:08+09:00",
       "verification": "headline_only"
     },
     {
@@ -134,30 +134,12 @@
       "verification": "headline_only"
     },
     {
-      "title": "전북 경제인들, 내년 경제 전망과 기업 대응전략 모색 - 전북도민일보",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd3o1U3BrU3hzQWJBSUpzLWJSbDRuUEVTRGQ0ZEpOX3VfTnB3dFFyc0Z0U05NdXhLNlNVSVVmU2xULW11b191bUZaY3luZmdMOWl2S05WcVl6a0FIMjFSUzRIOVhOVTVoYTdYbmpzQUVvQUhueEVvYlJqbmdMTUVMa0wxanVRakE?oc=5",
-      "category": "경제·민생",
-      "category_id": "economy",
-      "source": "전북도민일보",
-      "published_at": "2026-12-16T16:15:00+09:00",
-      "verification": "headline_only"
-    },
-    {
       "title": "\"내년에도 '고금리·고물가·고환율' 이어져\"…'전북경제 리더스포럼' 열려 - 전민일보",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qdEhzQXczUUxtWExpMmU1bUZkVzFya2p3Ny1YX2RzTy1hMzNDVXZ5Y2NzYlRvcEF1LVVpS2NIVXlTOTBTcGlRNWRMWFRDUWs2bXBfYi1fLWNPYmhxV0xrYUdaNHJLckRGdGVZZA?oc=5",
       "category": "경제·민생",
       "category_id": "economy",
       "source": "전민일보",
       "published_at": "2026-12-16T16:35:36+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "[환율 전망] 장단기 금리차가 원화에 보내는 경고 - KB Think",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aemZRdDdkVkxyM25DOTNkMlRaTkZXRjQ0MDhsWFdfbXVFYWN6Y28yeklrNWxUX3V4eFNlckpxSmdKWVFMMTRFNUJVQS00Vk1hMXp0cEdENE5WT0Y5Wm5yQw?oc=5",
-      "category": "경제·민생",
-      "category_id": "economy",
-      "source": "KB Think",
-      "published_at": "2026-12-16T08:06:46+09:00",
       "verification": "headline_only"
     },
     {
@@ -170,12 +152,21 @@
       "verification": "headline_only"
     },
     {
-      "title": "[매일 금리·환율 브리핑] 12월 16일, 원/달러 환율 5.6원 상승 - 데일리팝",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vd3ZCVlRsQUdJNEFIdzU0R1p5RFpoWXFybldMWUdDUWZLWWxJc0ZsSXdfaHcyWDZYOFY0dFVJUjh3UW44dVdNZUhVZzc3eWFic0kwTHM2bEcyTEJXMHRnang2ckM3a09C?oc=5",
+      "title": "[환율 전망] 장단기 금리차가 원화에 보내는 경고 - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aemZRdDdkVkxyM25DOTNkMlRaTkZXRjQ0MDhsWFdfbXVFYWN6Y28yeklrNWxUX3V4eFNlckpxSmdKWVFMMTRFNUJVQS00Vk1hMXp0cEdENE5WT0Y5Wm5yQw?oc=5",
       "category": "경제·민생",
       "category_id": "economy",
-      "source": "데일리팝",
-      "published_at": "2026-12-16T18:00:00+09:00",
+      "source": "KB Think",
+      "published_at": "2026-12-16T08:06:46+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "전북 경제인들, 내년 경제 전망과 기업 대응전략 모색 - 전북도민일보",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd3o1U3BrU3hzQWJBSUpzLWJSbDRuUEVTRGQ0ZEpOX3VfTnB3dFFyc0Z0U05NdXhLNlNVSVVmU2xULW11b191bUZaY3luZmdMOWl2S05WcVl6a0FIMjFSUzRIOVhOVTVoYTdYbmpzQUVvQUhueEVvYlJqbmdMTUVMa0wxanVRakE?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "전북도민일보",
+      "published_at": "2026-12-16T16:15:00+09:00",
       "verification": "headline_only"
     },
     {
@@ -188,21 +179,21 @@
       "verification": "headline_only"
     },
     {
-      "title": "총재도 몰랐던 지방 이전…“몸에서 심장 분리하듯 韓경제 충격” - 서울경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zYkNnXy0xWmtNdEZtYldKTHY4YUlsX3pCN3VXdFpBWVFQUzRVMjVKNjJfZzVaWTU0R01fVm9PeENubjA1dk5UbEM1ZWRKNUE1VFHSAVNBVV95cUxOb3gxX19wQ0lyUl9tMnNsSU43dTNJdlJjYnlLMXNkNmFqX005R1RoSl9hRmQ1ZWhfRkxoMmp5Rk0zaWtGdElXemlHRlczX2RGY1FHMA?oc=5",
-      "category": "경제·민생",
-      "category_id": "economy",
-      "source": "서울경제",
-      "published_at": "2026-12-16T18:50:14+09:00",
-      "verification": "headline_only"
-    },
-    {
       "title": "전북 경제인 한자리에…새해 경제전망과 성장전략 모색 - 전라매일",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2TkRRNkhrdTZtYktuaGk2bk9fWTBzbHJTYm1BNVZTVkxuQlZDNGFGN1JvVGdPdnZJZy1LQkp0aHh5X2NpSWNzNXRXck9KM0RtNUlHUkhLaTZXX1hJNkxQcXRSWVFJUWFYM1I4dzV0MXRwTmdKV2NCMlRZZ3ZWbFE?oc=5",
       "category": "경제·민생",
       "category_id": "economy",
       "source": "전라매일",
       "published_at": "2026-12-16T16:02:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "대만 금리 결정 임박…고성장·물가 압력 속 AI 둔화가 변수 - 애플경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01LXdRQmxyckU4YnJuQlh1MlpxZ3hHTENJRWRrQlFKTl9hOVNZalBMMi1mTDdkTy1SSk9UYVZid3RLU25YdTZEQm1JaW1YbVFtZ2dzQkdXazhsTFFfNmFaS2dxcDE5bjRxRUoyRFpqX0U?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "애플경제",
+      "published_at": "2026-12-16T14:58:51+09:00",
       "verification": "headline_only"
     },
     {
@@ -224,12 +215,21 @@
       "verification": "headline_only"
     },
     {
-      "title": "이 대통령, 외교·안보수장 3인 임명 수순… 임웅순은 '당일 시한' - 한국일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13TmJ0MUlSdTFUWVgtUE51aGh5VENqMGVUZGNBMVcyUEF5VjBKOVBsWkQ4b0Zuc09VMWJkZEdDdDdoQ1JZRktwMGF3TGZNTVAybmVJb3JJbXBBTEVmd01ndVRHOHdrUkZsckZWeVVQeGdXdjjSAXNBVV95cUxNd05idDFJUnUxVFlYLVBOdWhoeVRDajBlVGRjQTFXMlBBeVYwSjlQbFpEOG9GbnNPVTFiZGRHQ3Q3aENSWUZLcDBhd0xmTU1QMm5lSW9ySW1wQUxFZndNZ3VURzh3a1JGbHJGVnlVUHhnV3Y4?oc=5",
+      "title": "총재도 몰랐던 지방 이전…“몸에서 심장 분리하듯 韓경제 충격” - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zYkNnXy0xWmtNdEZtYldKTHY4YUlsX3pCN3VXdFpBWVFQUzRVMjVKNjJfZzVaWTU0R01fVm9PeENubjA1dk5UbEM1ZWRKNUE1VFHSAVNBVV95cUxOb3gxX19wQ0lyUl9tMnNsSU43dTNJdlJjYnlLMXNkNmFqX005R1RoSl9hRmQ1ZWhfRkxoMmp5Rk0zaWtGdElXemlHRlczX2RGY1FHMA?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "서울경제",
+      "published_at": "2026-12-16T18:50:14+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "트럼프, 李에 '돌발 청구서' 내밀까… 석 달 만의 정상회담, 낙관론 속 경계령 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwbVVUMmR1aGVfeVU1SWRrR2xTREp3NDhaaTc4a08tWUZ3ZXJLcFBhS01fX04wXzBwTFJCSERzOVRYVnZhSGFzT01PTnA5Z2xlN3JfZi0zWFlQcFJWWElhMlNJVDZwMUUwZEV2dzNn0gFzQVVfeXFMT2VQT0RaWldjeVJzRHdPaWZscjVRSndUV0RaS2k3YkZxSmE5S01iUC1EdmV0d0tsVS1pd09GVFpVSEpHMXU4RGxhZ1BnWEd4RDI5WTZjX1JMX1g0ckZ1OEk0SlVHT0hVd1lqYVF2ZE8xM1FsMA?oc=5",
       "category": "정치·안보",
       "category_id": "politics",
       "source": "한국일보",
-      "published_at": "2026-12-16T17:23:00+09:00",
+      "published_at": "2026-12-17T04:30:00+09:00",
       "verification": "headline_only"
     },
     {
@@ -260,21 +260,21 @@
       "verification": "headline_only"
     },
     {
-      "title": "이 대통령, 19일 트럼프 대통령과 정상회담…경제·안보 협력 논의 - 코리아방송",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5RzhGWDVCZ0dRb3J0ZUx1T2hSZWMyWWMtc1htYVYxeHFhY3JPcm9zNWMxWjF0ZUlsR2F4MlJvVnhaaktFU0JzcXMwYmt0UzFqNWJFRHNNR2t6bjNnT04tNVZfT2trQ2M?oc=5",
-      "category": "정치·안보",
-      "category_id": "politics",
-      "source": "코리아방송",
-      "published_at": "2026-12-16T20:37:44+09:00",
-      "verification": "headline_only"
-    },
-    {
       "title": "[외교부] 2026년 제2차 「경제안보외교 자문위원회」 회의 개최 - 한국시민기자협회 뉴스포털1",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lWWladjdyZHFOcEFtRWlreVh0elFvVnJLbFhYWXRRN2YtV25wMGVhbHh1RmhkUFJIbDVmd19nMXVuQ3FjYWhMUlhDcFZTRzhCY2tsQ2VKVUlhc0pGSzdJTS1tQjJBTzNDV2llLThjYzdvSXVD0gF3QVVfeXFMUGtrN0w0dERuWHBRVlQzNmRnREtRSjFUR2VLdC1tWURGQmI5VklNaHhqdm51WDI1VFFRdnBiMjgxWko2TVJtdkdwRVVCa1gtRl80YzZpTmlVMklmU1VoZEp1NmpySkMtbTdHdXVIQk54MzJraUJEN2s?oc=5",
       "category": "정치·안보",
       "category_id": "politics",
       "source": "한국시민기자협회 뉴스포털1",
       "published_at": "2026-12-16T20:57:43+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "이 대통령, 19일 트럼프 대통령과 정상회담…경제·안보 협력 논의 - 코리아방송",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5RzhGWDVCZ0dRb3J0ZUx1T2hSZWMyWWMtc1htYVYxeHFhY3JPcm9zNWMxWjF0ZUlsR2F4MlJvVnhaaktFU0JzcXMwYmt0UzFqNWJFRHNNR2t6bjNnT04tNVZfT2trQ2M?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "코리아방송",
+      "published_at": "2026-12-16T20:37:44+09:00",
       "verification": "headline_only"
     },
     {
@@ -296,12 +296,12 @@
       "verification": "headline_only"
     },
     {
-      "title": "영 김 \"李대통령, 중국과 관계 강화해 美와 마찰… 솔직한 대화 필요\" - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT01oNXpSeWZFcHVHbFA2V1NNb1I2amFIZWJkaHVQc2ttTWhDdF9EaEY2WUJJWkNUbjlJU3NSYTFLS2N5QU1PUVJPQmNrNUd3OHpiaWpWSnJnNHluMERQM0xSQ1FkSVRTX08zUFMtQy0wcWJQTXBqZ3F0VWV4ck1JVU5HSjY?oc=5",
+      "title": "이 대통령, 외교·안보수장 3인 임명 수순… 임웅순은 '당일 시한' - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13TmJ0MUlSdTFUWVgtUE51aGh5VENqMGVUZGNBMVcyUEF5VjBKOVBsWkQ4b0Zuc09VMWJkZEdDdDdoQ1JZRktwMGF3TGZNTVAybmVJb3JJbXBBTEVmd01ndVRHOHdrUkZsckZWeVVQeGdXdjjSAXNBVV95cUxNd05idDFJUnUxVFlYLVBOdWhoeVRDajBlVGRjQTFXMlBBeVYwSjlQbFpEOG9GbnNPVTFiZGRHQ3Q3aENSWUZLcDBhd0xmTU1QMm5lSW9ySW1wQUxFZndNZ3VURzh3a1JGbHJGVnlVUHhnV3Y4?oc=5",
       "category": "정치·안보",
       "category_id": "politics",
-      "source": "조선일보",
-      "published_at": "2026-12-16T06:18:05+09:00",
+      "source": "한국일보",
+      "published_at": "2026-12-16T17:23:00+09:00",
       "verification": "headline_only"
     },
     {
@@ -314,21 +314,21 @@
       "verification": "headline_only"
     },
     {
-      "title": "한국은행 세종 이전 논의…국가 금융·행정 지형 바뀌나 - 서울일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3V0ZmejNuenpHRmVCQ2c0d25tWnJhZVZBUDZONjJPaVVYMnZrQUY2eHpZV1VqQzdCcDNKYjF1eFJId1ZQajdUVkY5YmdoXzUwdU1ZNDY5RUxISGZudzc2RlpWQXBFcXFGTC1iY9IBb0FVX3lxTE4zczJCaEgwRkF1OXY1YUZyQXBjX2gwWXhYNnpQS3h6S3lRS094OXp6STA4MG01X3hlTjhtNEtfUVNFTXppbXhyOE9wOVBiell5QXcweUR1N01tM2VsVGcydXdTWDAwaENOc2hXYXBzWQ?oc=5",
-      "category": "정치·안보",
-      "category_id": "politics",
-      "source": "서울일보",
-      "published_at": "2026-12-16T15:00:35+09:00",
-      "verification": "headline_only"
-    },
-    {
       "title": "'포스트 네타냐후' 맞은 이스라엘…\"對이란정책 큰 변화 없을것\" - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWM21iOGVvVHZEUmNnX0cyTzNUblZLUjR4UVQ0bXYyYWlSaElRcmRiSUsxX3h1bklGdGJqMTBzYzFoekxIVEZJRWV1d0U3cTFBRlktSlhoM0d6RHfSAWBBVV95cUxQbU9IVm9Cb3ZJLWZVdnFheVI3ZWxlSzBfR0dsYkdTc0c5SEhSSjA0VDlZVG9QYXBkTHU3RU1GZFlnaExCWHo0VGdIcElOZmpmd3B1ejh2M1BkRXJJaVNMYm8?oc=5",
       "category": "정치·안보",
       "category_id": "politics",
       "source": "연합뉴스",
       "published_at": "2026-12-16T13:00:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "이재명·트럼프 19일 한미 정상회담, 핵잠수함·조선 협력·북미 대화 논의 전망 - 기독일보",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SRWxST0JwTWVzOHh2ZFdTQndkaWtRX2E1YVVWUnpSWXlUWTZFaEEteWRvVl9uX2psQmlkVzBvRE1CNG5DeDIwN2UzQ2lzTi1ILWtrU0xYRdIBXEFVX3lxTE5ZdHlFVU53cEREU2FVd2NQUS1Cd214bEFUVUZHSW1CZElpOFVGWEJmNEpaTmNFcTlHRTZ4Uzk0aWU5T3VpaEtBRzFPMk9UQ2xpR0xrX2tyRUNDaU1I?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "기독일보",
+      "published_at": "2026-12-16T15:21:31+09:00",
       "verification": "headline_only"
     },
     {
@@ -356,15 +356,6 @@
       "category_id": "global",
       "source": "폴리뉴스 Polinews",
       "published_at": "2026-12-16T18:12:22+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "G20 공동선언 '만장일치' 불발... '트럼프' 막무가내 때문 - 한스경제",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Rejh3WXBmc2NyQXpBR0U1V1IxRVFWd3Fib1p1eHZBVFU4U0VmYmJHcFV3c1FxT2VIZGVfZFZpbC1wUDI1c0lUMGhpc1ZiWEktc0JoWjdvcFdhR2xkd2J2RHN0S3h5TEtBUnJV0gFvQVVfeXFMTU9xdTJEbjdlTDZ3ajd2elRPR2lIMERtTWtBZFlNeDhHUjE5VTAtRTZhdnFXcjczcFBhQ2hBdUgzOXZHLWZZaXVENUVKOEtwSnIteklER1pfT1N5cm5EZ1RremNEb1ptMDV0TVlQU3o0?oc=5",
-      "category": "국제",
-      "category_id": "global",
-      "source": "한스경제",
-      "published_at": "2026-12-16T20:30:00+09:00",
       "verification": "headline_only"
     },
     {
@@ -404,12 +395,12 @@
       "verification": "headline_only"
     },
     {
-      "title": "[문화] 겨울 동화 속으로...中 제28회 하얼빈 빙설대세계 개장 - 서울뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uTG9BZ0FGLVpwdDVVcGp1dmxzbkUtNDhFQ1ZwQkNRWlhJcDdsUDE3TVlmTkVJRnVteVVIQ0FReVB6N0x3SnJaV01tQ1czZ3otbDRNTVhDYmhBWE1KZk1XMlVIUlVxclZQX213?oc=5",
+      "title": "[경제+] 정책 지원·금리 경쟁력 업고...中 상업은행, 역외 녹색채권 발행 '잰걸음' - 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDWXIwTjNYNDJseWpjRzRNclZOVXNBLXVrX2pOc1UtQUJtNW1UNlFjYjNjMnpqZm5mRG9VeThwWUozcm9GVU1PcGVxaUZVOWI0WnVrQ256bzVZTUFGdGowUThUbmZKVDQ1RThv?oc=5",
       "category": "국제",
       "category_id": "global",
       "source": "서울뉴스통신",
-      "published_at": "2026-12-16T20:00:02+09:00",
+      "published_at": "2026-12-16T14:47:43+09:00",
       "verification": "headline_only"
     },
     {
@@ -422,21 +413,30 @@
       "verification": "headline_only"
     },
     {
-      "title": "[경제+] 정책 지원·금리 경쟁력 업고...中 상업은행, 역외 녹색채권 발행 '잰걸음' - 서울뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDWXIwTjNYNDJseWpjRzRNclZOVXNBLXVrX2pOc1UtQUJtNW1UNlFjYjNjMnpqZm5mRG9VeThwWUozcm9GVU1PcGVxaUZVOWI0WnVrQ256bzVZTUFGdGowUThUbmZKVDQ1RThv?oc=5",
+      "title": "[문화] 겨울 동화 속으로...中 제28회 하얼빈 빙설대세계 개장 - 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uTG9BZ0FGLVpwdDVVcGp1dmxzbkUtNDhFQ1ZwQkNRWlhJcDdsUDE3TVlmTkVJRnVteVVIQ0FReVB6N0x3SnJaV01tQ1czZ3otbDRNTVhDYmhBWE1KZk1XMlVIUlVxclZQX213?oc=5",
       "category": "국제",
       "category_id": "global",
       "source": "서울뉴스통신",
-      "published_at": "2026-12-16T14:47:43+09:00",
+      "published_at": "2026-12-16T20:00:02+09:00",
       "verification": "headline_only"
     },
     {
       "title": "[국제] 쿠바, 콜롬비아 단교 결정 규탄...\"미국에 굴종\" - 서울뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5NVoydU95MWFtSG80VzRwQ1NVdzFKWkJrYmVhVUpyWHBGX29tUjVqZ29xNFk2MWVrdDBHUE9NQmtleTJGZm5VU2NxblpxNDR1WXBQWVZicVppbVlfajBpalU4NjBXMXczRFlWaA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQT0p5UEV4X01jWi1iVzM1a1NLR3ZpME5MT1B3RVVuMXNyZEpxU2l1N2xiZkdZS2E5cmhYbzU1UUtGd2F3OHhLQUNZTlRRclBhZTlybHRvLWQySE1mWnVIZEtFLUFKWUlqMVlv?oc=5",
       "category": "국제",
       "category_id": "global",
       "source": "서울뉴스통신",
       "published_at": "2026-12-16T14:24:43+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[기획∙경제+] 아세안, EU 제치고 첫 상하이 최대 무역 파트너로...대한국 수출입도 72.8% 급증 - 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEMU51OE1wNmdRNjQ4QzZvUnRhSGlib25UZHdGeHhBWGFNajlGRDl6dXlEY19RdXRyZ0lGNnBnMlZqM01sRk10N3pNaVBWMlNVcFhWdU8wLVBGSktFbThGeTF6ZS1pQ0NQNWRnTQ?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "서울뉴스통신",
+      "published_at": "2026-12-16T13:37:37+09:00",
       "verification": "headline_only"
     }
   ]
