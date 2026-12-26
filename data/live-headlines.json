@@ -1,10 +1,10 @@
 {
   "version": 1,
   "date": "2026-12-26",
-  "slot": "noon",
-  "slot_label": "점심",
-  "scheduled_at": "2026-12-26T12:30:00+09:00",
-  "collected_at": "2026-12-26T19:29:31+09:00",
+  "slot": "evening",
+  "slot_label": "저녁",
+  "scheduled_at": "2026-12-26T20:00:00+09:00",
+  "collected_at": "2026-12-27T01:44:31+09:00",
   "verification": "headline_only",
   "articles": [
     {
@@ -14,6 +14,15 @@
       "category_id": "stocks",
       "source": "매일경제",
       "published_at": "2026-12-26T07:02:57+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "외국인 2.3조 팔고 기관 3.7조 샀다…올해 마지막 3거래일 코스피는 - 데일리25",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95VUgtU0o0S2dRd3JOdEI0YVc2N2x1MUFVS1hWc3NENTRoZURKdWdUNEplMlVPeUx4SXlwY192RHdwcEQwd2VxZXk3U3JoU2tqeldvSFFmX0lKdk9SaWxsNlFyZjJQaU14TWdLclh3?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "데일리25",
+      "published_at": "2026-12-27T00:15:00+09:00",
       "verification": "headline_only"
     },
     {
@@ -35,6 +44,15 @@
       "verification": "headline_only"
     },
     {
+      "title": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중 매도 - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sRkVQOUplNE8zT2ZRZzdIY2xCM2hpYU1aZkZnMGVCa1RtaVZPWWV3TEZwMTJmcVNlb3JCNG0zSGdiMXpMS3hISnhISWswNjVFVTEwVS0yNjNGRTg?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "KBS 뉴스",
+      "published_at": "2026-12-26T10:59:00+09:00",
+      "verification": "headline_only"
+    },
+    {
       "title": "[2026 금융 결산①] 9000→5000…천당과 지옥 오간 '롤러코스피' - 뉴시안",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02TjNhWkVGRDFGamNkb0Nkb0NDNGxxTFprNDlJeTFaWHVfMm1Gdk92eldmYUVlSjZEZnUzNDBhck5Kc2NiTGppLThoY2ZZMWpwYWFVVWtiSHpIQUtWMHlOaFlEYVEzSVpqUGtISA?oc=5",
       "category": "증시",
@@ -44,12 +62,12 @@
       "verification": "headline_only"
     },
     {
-      "title": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중 매도 - KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sRkVQOUplNE8zT2ZRZzdIY2xCM2hpYU1aZkZnMGVCa1RtaVZPWWV3TEZwMTJmcVNlb3JCNG0zSGdiMXpMS3hISnhISWswNjVFVTEwVS0yNjNGRTg?oc=5",
+      "title": "12월 5주차(12.28~01.01) 경제 일정, 이번 주 뭘 봐야 할까? - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGRfRmVEQU1iSVFsR3NyRlRuVU9hY3h1enFHdDZXbG9YcWlyejNuN1RVU1Z2ZG5sVldYZ2JhV252WnM0R2g3OFNvakJrdmNuWnlFMzNJUGtRZlB2el9NSzFfeDlOcGViQm5tQVVnNEVrZ0dYQ2hSajI4eFpDamg3QnFaVXJZcUxBM3c?oc=5",
       "category": "증시",
       "category_id": "stocks",
-      "source": "KBS 뉴스",
-      "published_at": "2026-12-26T10:59:00+09:00",
+      "source": "네이버 프리미엄콘텐츠",
+      "published_at": "2026-12-26T19:05:00+09:00",
       "verification": "headline_only"
     },
     {
@@ -71,21 +89,12 @@
       "verification": "headline_only"
     },
     {
-      "title": "12월 5주차(12.28~01.01) 경제 일정, 이번 주 뭘 봐야 할까? - 네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGRfRmVEQU1iSVFsR3NyRlRuVU9hY3h1enFHdDZXbG9YcWlyejNuN1RVU1Z2ZG5sVldYZ2JhV252WnM0R2g3OFNvakJrdmNuWnlFMzNJUGtRZlB2el9NSzFfeDlOcGViQm5tQVVnNEVrZ0dYQ2hSajI4eFpDamg3QnFaVXJZcUxBM3c?oc=5",
+      "title": "코스피 5,246로 연말 앞둔 한 주…뉴욕 3대 지수 2주 연속 상승 - CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiUkFmcFUzbjgybnZubEg0NmQ5YzB3cHJUaHFtV09ZRmR5b1ZQUThhdmR4S2xGSU05TFlGUXZwVzhtUDZuaWYtS01XOXljMlp4MllGZEpHekR0SWd3UE10d0YzcFJnUUct?oc=5",
       "category": "증시",
       "category_id": "stocks",
-      "source": "네이버 프리미엄콘텐츠",
-      "published_at": "2026-12-26T19:05:00+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "존 리 존리의부자학교 대표 “주식투자 유일한 목적은 노후준비… 직접투자보다 ETF에” - 주간조선",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VNVV6VkRzcGNFMEVHQll4TWlnZWNzQ3phdWFIWGdxNmtCSkxlT1Y2N2ZPSlJ4N1UzR3FubGthdFNmZC1WN0h1YzZQRExLRmtUbkhFekx1N3J1eGprc011aFdOaU5yeFN3bTlv?oc=5",
-      "category": "증시",
-      "category_id": "stocks",
-      "source": "주간조선",
-      "published_at": "2026-12-26T00:49:00+09:00",
+      "source": "CBC뉴스",
+      "published_at": "2026-12-27T00:48:48+09:00",
       "verification": "headline_only"
     },
     {
@@ -107,15 +116,6 @@
       "verification": "headline_only"
     },
     {
-      "title": "외국인, 이달 코스피서 11조5000억원 팔았다⋯삼성전자 지분율 17년 만에 최저 - 포커스온경제",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2R3BhZ3I1RlJPV2pMZTJVOUlyX2lUMXZJWGh4ci01NVh0NmhZV3FUQUg1Sm13cXYwRnhUMnpiTko2NTVkS2xpdE9tNDBxaXpRWGF5ckFFV1IzVHYtODNr?oc=5",
-      "category": "증시",
-      "category_id": "stocks",
-      "source": "포커스온경제",
-      "published_at": "2026-12-26T12:39:50+09:00",
-      "verification": "headline_only"
-    },
-    {
       "title": "[美 의존 보고서④] 반도체가 끌어내린 환율…내년엔 美 금리·해외투자가 관건 - 투데이신문",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qYlVPSkF6VF85QVBZdXl6emRGU3lYWklFeDl6MkhUSmdSOWFxYk5oa3VxbE5lN0Y5aGh4VG5nYVhJSUhGNjUwQUFnR0IxVzYya2dqUmdnM1k0ckdHekI5a0ZISEkwM3hMWXVz0gFvQVVfeXFMUHVDdGJNOTFjbzBxU2daYWVWVzVmdTZuM1pZNW5pWU9XaWp0c01yTjlVUEZKRFVNVFdYVGpUcGRUTGVTbnI2Sm14bF9TdnF4eGY3c0NfeGZDYWJqLWFjeDNnT09XNW5ONV9SakUtM1dR?oc=5",
       "category": "경제·민생",
@@ -134,6 +134,15 @@
       "verification": "headline_only"
     },
     {
+      "title": "LG硏\"반도체 훈풍에 한국 2027년 성장률 3.6%\" - CNews",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JbURiUl9HV3V1bEJibmlaRFBmNHlIWTNoaDhaWkQzX0Z1SmJhWVVYNy1FN0JsZGZMUnBBOWY0dUplVS1xeEdwUWFzNVdOQ3ctRVlKUHdLcFlZZVdReVBsbHdLV2NobDZDX0VLMzVEX2NGQm9sYTFF?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "CNews",
+      "published_at": "2026-12-26T10:00:00+09:00",
+      "verification": "headline_only"
+    },
+    {
       "title": "최상엽 연세대 교수, '이슈 픽 쌤과 함께’ 서 강연…2027년 한국 경제 전망과 반도체 호황의 명암 분석 - 한국강사신문",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UckJVT0pDbjJ6Z1haUkE3YVZaMU14aFc3QkVqRi1zYk5qR2dlWGlhTVkwMFpoU251QzhrZ2lMd3pfOS01OEVnb0N1Z2tvQXN5a2NYcV80QWlndVdBUHVqZGN5N3loampnbUd3ZTE2Wlg?oc=5",
       "category": "경제·민생",
@@ -143,21 +152,12 @@
       "verification": "headline_only"
     },
     {
-      "title": "[금시세] 국제 금값 순금 18k 등 금시세 얼마? - 게임톡",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QSFY1MnJPN0NzUkdZR1hIMVVPRksxckVlNk9GOVFyUmhzc0ZraXRyZV9HTlVNdk90VnZGMmp3bzExNFJocnFwUWZHbS1SMnZBTjRtR2dVU0xJY0IyTDNqdlBVOU9JNkQ0MWh0cA?oc=5",
+      "title": "미 PCE 근원물가와 연준의 1월 인상 근거 - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb2EzeVVmWl9mdXAxWHE1TTlGcjl6UVM4ZGFmbGx4cWJBMVZMRS1GbUY5d09GcFJwTEphTkJ3MWN6YjNEejBhNUxuZVpmTmIyZmVYX0NmVlQzVlRqelVTcDdONVFJbUV1MG5iMGZmSUI4RnJQNVBDRjRaMlRyc3NPLUVXMnBORnRVU1JwREd5YV9sdw?oc=5",
       "category": "경제·민생",
       "category_id": "economy",
-      "source": "게임톡",
-      "published_at": "2026-12-26T11:20:16+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "LG硏\"반도체 훈풍에 한국 2027년 성장률 3.6%\" - www.thecommoditiesnews.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JbURiUl9HV3V1bEJibmlaRFBmNHlIWTNoaDhaWkQzX0Z1SmJhWVVYNy1FN0JsZGZMUnBBOWY0dUplVS1xeEdwUWFzNVdOQ3ctRVlKUHdLcFlZZVdReVBsbHdLV2NobDZDX0VLMzVEX2NGQm9sYTFF?oc=5",
-      "category": "경제·민생",
-      "category_id": "economy",
-      "source": "www.thecommoditiesnews.com",
-      "published_at": "2026-12-26T10:00:00+09:00",
+      "source": "네이버 프리미엄콘텐츠",
+      "published_at": "2026-12-26T10:24:00+09:00",
       "verification": "headline_only"
     },
     {
@@ -167,6 +167,15 @@
       "category_id": "economy",
       "source": "헤럴드경제",
       "published_at": "2026-12-26T11:50:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[금시세] 국제 금값 순금 18k 등 금시세 얼마? - 게임톡",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QSFY1MnJPN0NzUkdZR1hIMVVPRksxckVlNk9GOVFyUmhzc0ZraXRyZV9HTlVNdk90VnZGMmp3bzExNFJocnFwUWZHbS1SMnZBTjRtR2dVU0xJY0IyTDNqdlBVOU9JNkQ0MWh0cA?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "게임톡",
+      "published_at": "2026-12-26T11:20:16+09:00",
       "verification": "headline_only"
     },
     {
@@ -197,6 +206,15 @@
       "verification": "headline_only"
     },
     {
+      "title": "이 대통령, 폭풍 SNS… \"한은 이전 공약했던 국힘, 세종 이전 반대 이유 제시해 달라\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvV3NwNW5IanhLU242NTUxdm52MjI4Mk9FelF6NHFfemMyR0t0aC1qTmoxMENMZ0E5LUpRMVEydUJzQkkyMUkwazlod1V0Q2pUZG9mNG4tT2U4SURUWVlEWWF2QnRGeVBLZ3pKMU9R0gFzQVVfeXFMTTFkNm9xZS0tZFpjSmZMRU5GWi1DdFZzY1RJeTJ3QS1zamFyOHEwYzhmTnNoQ0pNeUlIbUE3UjEwVndUa29wUERkcTdKWjJaR3NSSzcwZzZ6OFFwZXJSNTdKUTdxMVd0SHVlSnRjMUhPNExocw?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "한국일보",
+      "published_at": "2026-12-26T16:13:00+09:00",
+      "verification": "headline_only"
+    },
+    {
       "title": "이 대통령 “‘한은 춘천 이전 공약’ 국힘, 세종은 왜 반대?” - 부산일보",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zSVphS0lROGpmSTMzOU8tSGtvWDJJMFNwZHdtZEt2d3lRcVlycFl3S3FXd3JvTmRMUnVJOERHU1BHc2hOUVBBNHVMN0d0bFlvcjJKWGJFSWZuME8xWmRMMnpLZThjZUVKU242SmlrSkhaSVRx?oc=5",
       "category": "정치·안보",
@@ -215,21 +233,30 @@
       "verification": "headline_only"
     },
     {
-      "title": "이 대통령, 폭풍 SNS… \"한은 이전 공약했던 국힘, 세종 이전 반대 이유 제시해 달라\" - 한국일보",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvV3NwNW5IanhLU242NTUxdm52MjI4Mk9FelF6NHFfemMyR0t0aC1qTmoxMENMZ0E5LUpRMVEydUJzQkkyMUkwazlod1V0Q2pUZG9mNG4tT2U4SURUWVlEWWF2QnRGeVBLZ3pKMU9R0gFzQVVfeXFMTTFkNm9xZS0tZFpjSmZMRU5GWi1DdFZzY1RJeTJ3QS1zamFyOHEwYzhmTnNoQ0pNeUlIbUE3UjEwVndUa29wUERkcTdKWjJaR3NSSzcwZzZ6OFFwZXJSNTdKUTdxMVd0SHVlSnRjMUhPNExocw?oc=5",
-      "category": "정치·안보",
-      "category_id": "politics",
-      "source": "한국일보",
-      "published_at": "2026-12-26T16:13:00+09:00",
-      "verification": "headline_only"
-    },
-    {
       "title": "한일 외교장관 첫 전화 통화…셔틀외교 기반 실질협력 논의 - 뉴스코리아",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLUDh0U3NUTG9HeWprNEwzN3Q0T0Z4UTNYdlhCNEgyNE1EZ0sxNFZqblhPZkdaeDEzREJ1bDJ2MmFkU2dMb2hXTFJoakdLNlBlYUdLZ2VobjBXTC1CWmw4QlVqa2ctUmFfVk4tVzdn?oc=5",
       "category": "정치·안보",
       "category_id": "politics",
       "source": "뉴스코리아",
       "published_at": "2026-12-26T15:24:59+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "한미 안보협의 재개 합의에도 온도차… 후속 협상 속도낼까 - 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zbEpDU3pNRFVXc2JoREM4b0g3RmNuRS1sRHdCVHI1RGFxVjFvaUlHbzJJUXM0NC1uSWRBYUNwR3FSN3VVRGVOald5LXExUl9jc1lhSlVaakJYZ25yYVJ1R0c3OEp1a1dkdFE?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "천지일보",
+      "published_at": "2026-12-26T21:00:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "국힘 장동혁 \"李대통령, 한은 이전 결정하고 야당 탓\"⋯사흘째 도보 투쟁 - 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GM1RPMFI3TXcyVlgweEZNckxqWUh0UWhmaDVHTkJpSFBDc1hydnJKWHZxdVV5MUYtVFZ6cHpxMTlRMzNPRkRrQXZzZw?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "아이뉴스24",
+      "published_at": "2026-12-26T20:26:04+09:00",
       "verification": "headline_only"
     },
     {
@@ -251,12 +278,12 @@
       "verification": "headline_only"
     },
     {
-      "title": "'인기는 됐다'는 李…‘폭풍 트윗’으로 국정성과 승부수 - 이데일리TV",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jZ2pSU00wSkp4YWdsMkVCekZrNFVNMzlXeHJtNVFuQTU3bWxBeVRCTzBOTW1ZN3dQQWREU2o0RTBZTGg1WWo0Y19kdlRvVG9wYmNvOGRuajRFbmV6Y0htR0JSWHR3cnRUZXgtSlBQMldESGVTTlZTVFhhWQ?oc=5",
+      "title": "국민 65% “한반도 평화 악화”…68%는 “北 비핵화 목표 유지해야”[데이터로 본 정치민심] - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85WUc4M19aelFldEtLODh4b1hrZV9QQkJiMWd6Y19Cck1JSENEdTFxNUxJSVBUME0xbS1UczhMbUN0MF9mZ3VfQkJ4T1lTMnBVV2fSAVNBVV95cUxPTDNibERCVHNFMnlqU0RIOFUwYkpCOUk4T0VZMmZJMkhTQlhnaFNEejl5S3Byb092anYyZkozdmctUF85a1RSTUhFZDFrc1dndGFYUQ?oc=5",
       "category": "정치·안보",
       "category_id": "politics",
-      "source": "이데일리TV",
-      "published_at": "2026-12-26T18:00:00+09:00",
+      "source": "서울경제",
+      "published_at": "2026-12-26T06:30:00+09:00",
       "verification": "headline_only"
     },
     {
@@ -269,21 +296,12 @@
       "verification": "headline_only"
     },
     {
-      "title": "李대통령 \"외국 AI에 목숨줄 맡길 수 없어\"⋯AI 교육비 지급 구상 - 아이뉴스24",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XYXhNWkFmRXc5NXFEaEFRWEhoOHA4T3FiV3V6NXJOV3g3NlotV3FRUkRpQ3FvOWt2VEpFbzVhbU9ER25EdG54c1Z1VQ?oc=5",
+      "title": "'인기는 됐다'는 李…‘폭풍 트윗’으로 국정성과 승부수 - 이데일리TV",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jZ2pSU00wSkp4YWdsMkVCekZrNFVNMzlXeHJtNVFuQTU3bWxBeVRCTzBOTW1ZN3dQQWREU2o0RTBZTGg1WWo0Y19kdlRvVG9wYmNvOGRuajRFbmV6Y0htR0JSWHR3cnRUZXgtSlBQMldESGVTTlZTVFhhWQ?oc=5",
       "category": "정치·안보",
       "category_id": "politics",
-      "source": "아이뉴스24",
-      "published_at": "2026-12-26T16:33:03+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "국민 65% “한반도 평화 악화”…68%는 “北 비핵화 목표 유지해야”[데이터로 본 정치민심] - 서울경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85WUc4M19aelFldEtLODh4b1hrZV9QQkJiMWd6Y19Cck1JSENEdTFxNUxJSVBUME0xbS1UczhMbUN0MF9mZ3VfQkJ4T1lTMnBVV2fSAVNBVV95cUxPTDNibERCVHNFMnlqU0RIOFUwYkpCOUk4T0VZMmZJMkhTQlhnaFNEejl5S3Byb092anYyZkozdmctUF85a1RSTUhFZDFrc1dndGFYUQ?oc=5",
-      "category": "정치·안보",
-      "category_id": "politics",
-      "source": "서울경제",
-      "published_at": "2026-12-26T06:30:00+09:00",
+      "source": "이데일리TV",
+      "published_at": "2026-12-26T18:00:00+09:00",
       "verification": "headline_only"
     },
     {
@@ -296,12 +314,12 @@
       "verification": "headline_only"
     },
     {
-      "title": "병역자원 줄자 軍부대 경비도 '외주'…내년 2곳 시범 - 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mdjBGcHZzS3FSRW5laXR6YzlsNmtMMWY4elNkMTVmZFJpNFpYdmhtUzN5VjBCNFZGajA2RUVoTjFhc2U5RUdnbWxWZ3dBR21hb1BGYjFpZmdZSlV5dGxWY1dQcVQ?oc=5",
-      "category": "정치·안보",
-      "category_id": "politics",
-      "source": "매일일보",
-      "published_at": "2026-12-25T23:14:15+09:00",
+      "title": "[오늘의 역사] 12월 27일, 다윈의 비글호 출항·IMF 출범·대한민국 유신헌법 공포 - 강릉뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iVHhVWURaUjBUUEgwSEduaEY5SFBZSWk0RF9sZklvbzlNZVVnMFRxNkg5MXlNR1JjTk5YYWE3OUgyenlOQU9XT2FlX1ROREVYdW1lRzRaMlI2bGt5OElDWFlzOE9WdjBDMk4yNWx4SQ?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "강릉뉴스",
+      "published_at": "2026-12-27T00:18:18+09:00",
       "verification": "headline_only"
     },
     {
@@ -314,21 +332,30 @@
       "verification": "headline_only"
     },
     {
-      "title": "최태원이 다시 묻는 한국 경제의 성장 공식 - 주간조선",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IV2F4YzlTZlhSc19lOTVwdTdiQ0JDQnZScnQxbmpHZVBsS1BseVRkRDMyU1NZRlk2TkJfa2FTZXktdUtXZkJUZWxpN3RuWkRyeU9mQWxfcFc3UXN0NmRJdVhUd3d0ZEU0WW5F?oc=5",
-      "category": "국제",
-      "category_id": "global",
-      "source": "주간조선",
-      "published_at": "2026-12-26T18:00:00+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "[중국경제 인사이드] 中 인민은행, 채권시장 과열 경계…기업 자금조달 양극화 뚜렷 - 글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTGdvVEJWd1BKTTZTQlVDcWYzQS15OWtoSFdWNWRsRThVUXAzV2dqYlRPQWFnNGxFdU1BOGdTclYyZXZWTWdadThmUHRlSndKSnpTV0NtVWQyU0F0cnNwTmlmd0g0N0JLRzM3RU5PalVLdC1NZWN5QWZVUk1XVmh5UFdB?oc=5",
+      "title": "트럼프 '이란 즉각 공격 없다'에 숨 고른 유가, 한 해 40% 오른 성적표는 남았다 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVUxVdTNNNndvMGhTeE14cVNlRVYycWd5TEo1SUVnUFYzRG9oVGdYM01kb1ZaeW5FX0J1LWhWUGsweV82czNNNHJCWE1qcnpua3FUeUVlODllZW12SVhWMk5uTGpGMkozTmF1cDQyUTJUbmxJY3MzWnUzS2hobmdtNnZ3?oc=5",
       "category": "국제",
       "category_id": "global",
       "source": "글로벌이코노믹",
-      "published_at": "2026-12-26T11:09:57+09:00",
+      "published_at": "2026-12-26T15:03:07+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "“100년 만에 독일 추월”…영국, 2044년 유럽 최대 경제국 되나 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3JnMk9Say11bi1qMFh0OEF1dGxvRVpBbF80WC1QRHJhc0JKRmpURC0yNzEzZTdlcXpPbnQ0RVBMcjNlYU5HQ1N5VEFqQ3NQNlE0Wkhsdy0xWF9HbG54OGY2UnZ5c2Z4U1dVWjJaRDFSWi1RMHRUX2M4cThaeE1kMzBpcGhHX0Qy?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "매일경제",
+      "published_at": "2026-12-26T20:17:17+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "中 상무부, 美 WTO 규칙 위반 ‘4대 행태’ 지목…“다자체제 복귀해야” - www.cn-insight.kr",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPOERSUllaYWhPa0xUSDFuZHRvWVpVcFYxVGxUNUZfN0lrazVZRkVodm45dHhKTmU1dnoyaHY5OWdYWUlwZHRHbVB2dUI5Y245elhRcXlXcm94WWdFQVRremRGTm9TMWJLTWc?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "www.cn-insight.kr",
+      "published_at": "2026-12-26T12:02:25+09:00",
       "verification": "headline_only"
     },
     {
@@ -341,30 +368,12 @@
       "verification": "headline_only"
     },
     {
-      "title": "트럼프 '이란 즉각 공격 없다'에 숨 고른 유가, 한 해 40% 오른 성적표는 남았다 - 글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVUxVdTNNNndvMGhTeE14cVNlRVYycWd5TEo1SUVnUFYzRG9oVGdYM01kb1ZaeW5FX0J1LWhWUGsweV82czNNNHJCWE1qcnpua3FUeUVlODllZW12SVhWMk5uTGpGMkozTmF1cDQyUTJUbmxJY3MzWnUzS2hobmdtNnZ3?oc=5",
-      "category": "국제",
-      "category_id": "global",
-      "source": "글로벌이코노믹",
-      "published_at": "2026-12-26T15:03:07+09:00",
-      "verification": "headline_only"
-    },
-    {
       "title": "[경제] 中, 지난해 세계 최대 제조업 국가 지위 유지...제조업 규모 확대·품질 향상 - 서울뉴스통신",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wUnZ1LWFLMTAzQldnOEwxMmNSc09Xa2NybTlPTjhtOEJhNXU5RXZ6X3QtSHFjWDRQZnJadFc3cmE5bW1RclBhT0lndTNWcVpfcVRrMTdRS2FJR2VJYUtnWGhhRU9PWFJBSGszUw?oc=5",
       "category": "국제",
       "category_id": "global",
       "source": "서울뉴스통신",
       "published_at": "2026-12-26T11:20:41+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "'한은 세종행' 논란에 李 대통령 \"국힘, '춘천 이전' 공약 않았나\" - 글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdnJ2eVJXZzJHTVU4S045dm1EOUFWeGpyMndldTdtT3I5bF9HdU04S0k0LUdTSFBKU0owamFBTkZQcjFvM0M4QzFXS0RLakp5ZzBqRDI3a2FMVGZibjhUMUVKaDhQSFJrMjczRGVvbDZ5N0RQaXYtT1pfSkRiTVdJbWVxQXI?oc=5",
-      "category": "국제",
-      "category_id": "global",
-      "source": "글로벌이코노믹",
-      "published_at": "2026-12-26T17:10:29+09:00",
       "verification": "headline_only"
     },
     {
@@ -377,6 +386,15 @@
       "verification": "headline_only"
     },
     {
+      "title": "[사진] 中 충칭, 판다 테마 모노레일 열차 정식 운행 들어가 - 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zWU52VjRqQVhhYkVJanlvdjhUcEhsajN2WlA4ZkppdUltc25XM0h4Q3ZiTTNGbENOZG1iRU1GNC1NTlhOM0l0NUx3dGo2bnV2Z1JwZGlLWUE5YzVtZUQ5Q1dibDUwYlUtT3lWXw?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "서울뉴스통신",
+      "published_at": "2026-12-26T16:50:22+09:00",
+      "verification": "headline_only"
+    },
+    {
       "title": "[경제] 中, 내년 소비재 이구환신 정책 개선...소비 확대·업그레이드 추진 - 서울뉴스통신",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tMDRzZGcxUHRkYjFiRVAwM1pYcHpOcFV6NFY4NDExbWVOdkNGNHJ1OVZCU2ZpSWxiYU1Mbm9yWGYyMzdvZktGMlRoTnJqQUNpOWczVDZTQk9zVDBMMUs1YVZOWVZPbGpIQXgtbQ?oc=5",
       "category": "국제",
@@ -386,30 +404,21 @@
       "verification": "headline_only"
     },
     {
+      "title": "[국제] 푸틴, 28만6천 명 징집 대통령령 서명 - 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQX0Q1TTBXbHNXZHFUekJwaGhRUW1sVTNuVTdEZUhwNjNsblY2UWhJSDVVVndvUHRMSVpmTWNhMFdOLU92V0I0RWU1WHJoUU9IcWYydDJPSjBUWEtJQmwxM0lNaE1UMWhVemlYcQ?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "서울뉴스통신",
+      "published_at": "2026-12-26T10:32:16+09:00",
+      "verification": "headline_only"
+    },
+    {
       "title": "[국제] 이스라엘 국방장관 \"네타냐후, 퇴임 직전 이란 공격 준비 지시...조사해야\" - 서울뉴스통신",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XTGM0aGFUNmJYS2lOcFVFbE9KcjFDajlqbTlpcjkzSTFGb2EzZ0ZmWHU3V2hQcGRKR1liMVFucjZqbWZiY2UwU3dWT1RNTVNZQ2h0UjdiU2lfcHFXeGYtdnRHazlyUUVmMm9TVQ?oc=5",
       "category": "국제",
       "category_id": "global",
       "source": "서울뉴스통신",
       "published_at": "2026-12-26T14:10:42+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "[환경] 中 우이산국가공원, 스마트 관리로 생태계 보호 강화...신종 생물 잇따라 발견 - 서울뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xRVllai0yb0Z4T082dFRfZldid3hkU0xVZDd5bzdJVGtpZkcxUjI1Z3BQUTBiWVYyelJGbUwyZW01OVpkZnpxak9qUS1rTk1ITERXYlBNX0pIU25DaVBucFp5VTNjdXhXM29wUQ?oc=5",
-      "category": "국제",
-      "category_id": "global",
-      "source": "서울뉴스통신",
-      "published_at": "2026-12-26T14:42:22+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "[사진] '루멍즈멍' 리허설 현장 - 서울뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WZGxvaDZzci0ycjdmeDhBbGJRbUpkX29VZzJPdFlwbDdSVmllQ18yb1NqNkJDalNaYXVwTVZHb3Rlem9qQ0JWTTAzUnE4cTZLVmwzaTJYVGFOdktkY3p3WjBHWXZGZVdOOW1TQQ?oc=5",
-      "category": "국제",
-      "category_id": "global",
-      "source": "서울뉴스통신",
-      "published_at": "2026-12-26T12:09:20+09:00",
       "verification": "headline_only"
     }
   ]
