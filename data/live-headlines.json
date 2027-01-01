@@ -1,19 +1,28 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "slot": "noon",
-  "slot_label": "점심",
-  "scheduled_at": "2027-01-01T12:30:00+09:00",
-  "collected_at": "2027-01-01T20:40:22+09:00",
+  "slot": "evening",
+  "slot_label": "저녁",
+  "scheduled_at": "2027-01-01T20:00:00+09:00",
+  "collected_at": "2027-01-02T03:40:20+09:00",
   "verification": "headline_only",
   "articles": [
     {
-      "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까 - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LMTQxMnJJaWlnYWQtaWlEM0hOMnp2TkJiMFA2MUdlWHA4d1RPclczMlNua2pZbkpOdVNzaF9rTHZzUVZPRTBqZmhDZF9aZEhxT2c?oc=5",
+      "title": "'검은 목요일'에 패닉…코스피·코스닥, 7%대 급락 마감(종합) - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKd2tTWGdIcmFDckowZk96ZXFTVVJyUzh5UFEzMDRMUG9NUGFoNXRQVU5vTkRnU2ViNWdkZUVmWFNWVXQ3QlJyZ2dzR2ZCNG9MMHc?oc=5",
       "category": "증시",
       "category_id": "stocks",
-      "source": "매일경제",
-      "published_at": "2027-01-01T14:08:15+09:00",
+      "source": "매일경제 마켓",
+      "published_at": "2027-01-01T19:41:15+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까 - 강릉뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBieUpZNVlWZW5CT0dhVmFqUkpSS25tUnVrNUF5Q1MwNV8wcmNGbTBnTV9USDh6N2FhOFE5eFVvWnF4WERpUG1QckFmcW9DNG5MZVpiNm05TjQ1ZGw3c1ZJVmFGcnBMel9SZDRUSDZCYw?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "강릉뉴스",
+      "published_at": "2027-01-01T21:58:21+09:00",
       "verification": "headline_only"
     },
     {
@@ -26,15 +35,6 @@
       "verification": "headline_only"
     },
     {
-      "title": "[신년특집] 코스피 9300 다시 갈까…2027년 한국 증시를 좌우할 6대 핵심 변수 - 데일리25",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9weC1sTC1tUVNDMkNuQW4zNnBhYkZtZ1hZUXdYdFRRd1NlZkZkcUFqbVhMaldibHdMTUQxTkVWQXJQX2M4R284YnE5dkYyS1RUR2EwQ2pfS3VaUjNfelNNSFdpV1ktcTQyLVBxRTVB?oc=5",
-      "category": "증시",
-      "category_id": "stocks",
-      "source": "데일리25",
-      "published_at": "2027-01-01T05:13:44+09:00",
-      "verification": "headline_only"
-    },
-    {
       "title": "산타랠리 놓친 韓 증시…코스닥 ‘1월 효과’ 기대감 - 한스경제",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hMlBOZEdwTDhXbmppT1pKZTV0Y0M2Vjk2dlhPekVpN1hERFA5WWhjalBqNWI0amJMUlhxWlNaLVg1NVl5TkU4TUdFOU9FblZDZS1Pa2VmRHY0WDFmWEw5XzFmUG95czN6WXR30gFvQVVfeXFMTnVPWlN4dzZtRzluWUlQUHZMcTJPcUYtMFVoYTZ2X3VUelpkc0FMZE16MkZ1UjU5N0lTOUxmSzFTbl9nTzRUWUJoTnFFR2ZnbHBlSHY0MjhNVHg3V0tuM0h0cENhX3V3NUJPY2RLQmlZ?oc=5",
       "category": "증시",
@@ -44,12 +44,12 @@
       "verification": "headline_only"
     },
     {
-      "title": "[한국증시] 12월 31일 국내 주식 휴장일…2027년 첫 개장일 및 거래 시간은? - CBC뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9maGFsS3F0U01PWlJWMDhSVl83WTNDbk1ENUt1RlNTaUtWZ0VPVTFMaTB0aFBtODl0Wmprb29sOUVBZU1HQUxLcW9DNkRtSTgyeTNyRlhELU9YTldMNVVpVmRaNUtwZ0lh?oc=5",
+      "title": "[신년특집] 코스피 9300 다시 갈까…2027년 한국 증시를 좌우할 6대 핵심 변수 - 데일리25",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9weC1sTC1tUVNDMkNuQW4zNnBhYkZtZ1hZUXdYdFRRd1NlZkZkcUFqbVhMaldibHdMTUQxTkVWQXJQX2M4R284YnE5dkYyS1RUR2EwQ2pfS3VaUjNfelNNSFdpV1ktcTQyLVBxRTVB?oc=5",
       "category": "증시",
       "category_id": "stocks",
-      "source": "CBC뉴스",
-      "published_at": "2027-01-01T18:44:26+09:00",
+      "source": "데일리25",
+      "published_at": "2027-01-01T05:13:44+09:00",
       "verification": "headline_only"
     },
     {
@@ -71,21 +71,21 @@
       "verification": "headline_only"
     },
     {
+      "title": "[한국증시] 12월 31일 국내 주식 휴장일…2027년 첫 개장일 및 거래 시간은? - CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9maGFsS3F0U01PWlJWMDhSVl83WTNDbk1ENUt1RlNTaUtWZ0VPVTFMaTB0aFBtODl0Wmprb29sOUVBZU1HQUxLcW9DNkRtSTgyeTNyRlhELU9YTldMNVVpVmRaNUtwZ0lh?oc=5",
+      "category": "증시",
+      "category_id": "stocks",
+      "source": "CBC뉴스",
+      "published_at": "2027-01-01T18:44:26+09:00",
+      "verification": "headline_only"
+    },
+    {
       "title": "올해 한국 증시를 가를 변수는…반도체 쥐고 코스닥 보라[주末머니] - 아시아경제",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vOEpnd2ZadmV3WkE3T3FIczB5ajNZRER4OXhaVVJ4LVc5TDBHOTRpNXFQTnVNUllvdmt2dGpnOThTNHZaN2FpZklRM1dzNG40b3JjaHJTVjNpd2hsWWlLZQ?oc=5",
       "category": "증시",
       "category_id": "stocks",
       "source": "아시아경제",
       "published_at": "2027-01-01T07:45:00+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "'어게인 9000피'? 코스피 새해 전망 보니… \"반도체 품고 코스닥 보세요\" - 한국일보",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBldkJtbVk0ZnZaTXJmX0ZsMUdtZmlyUW8yc2tEdDdqQll2SVhzS1hKQXZqYlZleUxndjBtYWl3dzlMQzFSVGxxeWxNU0hYWG1McnRFRE1aWG83d01DcE12TlNSYzFfemhPTHdUX3VB0gFzQVVfeXFMUHRaZ1dPby0zM2V4M25zYW9CcXBsUGtXQ1dYN2hYeExQRzdWOFdWZWU2UGRWOTJra2xLeG9FbWdkMERKLWtQUWdCZnh1NU5SbTZ2VGZ5dURlV3ctdkY2NGV3YzVYaWl6YkZnQnVyRWs3UWhsSQ?oc=5",
-      "category": "증시",
-      "category_id": "stocks",
-      "source": "한국일보",
-      "published_at": "2027-01-01T04:30:00+09:00",
       "verification": "headline_only"
     },
     {
@@ -98,21 +98,21 @@
       "verification": "headline_only"
     },
     {
-      "title": "2027년 달라지는 국내 자본시장…상폐 기준 개편·코스닥 승강제·배당 세제 확대 - 서울STV뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PYU1TT0wtNU1lNVA1S1NHczVOdjlibHZ1SklYZ1R5RTFfRF9IMDJEa0dYdi1QX3BtNXRQZnBjS2JNWnhnd0VlVjU4M2Y5YmQ4UUdUcGstb1ZnNnJJT1cyWnpqVHhiVzg?oc=5",
+      "title": "'어게인 9000피'? 코스피 새해 전망 보니… \"반도체 품고 코스닥 보세요\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBldkJtbVk0ZnZaTXJmX0ZsMUdtZmlyUW8yc2tEdDdqQll2SVhzS1hKQXZqYlZleUxndjBtYWl3dzlMQzFSVGxxeWxNU0hYWG1McnRFRE1aWG83d01DcE12TlNSYzFfemhPTHdUX3VB0gFzQVVfeXFMUHRaZ1dPby0zM2V4M25zYW9CcXBsUGtXQ1dYN2hYeExQRzdWOFdWZWU2UGRWOTJra2xLeG9FbWdkMERKLWtQUWdCZnh1NU5SbTZ2VGZ5dURlV3ctdkY2NGV3YzVYaWl6YkZnQnVyRWs3UWhsSQ?oc=5",
       "category": "증시",
       "category_id": "stocks",
-      "source": "서울STV뉴스",
-      "published_at": "2027-01-01T16:05:57+09:00",
+      "source": "한국일보",
+      "published_at": "2027-01-01T04:30:00+09:00",
       "verification": "headline_only"
     },
     {
-      "title": "상장사 공시 절반 넘게 장 마감 후 나왔다…휴장기 투자자 '주의보' - 전남일보|진일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BWG9oZzQxUnFEdmtFMUJQSmJzU0RjOFlWX3FDZXBQTDR5WkoteEpOa2lrX01XME1HOHI5cTBkbEtOQXhnWmF6cU9OcF9heXJmaTVObjhGNHBhNHY5OWtSMlV5VHhwRGxIbkJnRWJobw?oc=5",
+      "title": "한양증권 증시 예측 이벤트 참가자 60% \"내년 주도 업종도 '반도체'\" - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52SjBVOG8tank5UWJRdjNPV2F5cU9BZmMxMW9LTWlCeHBHWUVXU2NjMWQyckl0dmI3M3lkellnM0pFMHg0cVBmM0lOdnZPa2trQVk0MkZ6dm1WUTdQQjBuVm5ieWU2UW040gFuQVVfeXFMT2NweFhiMng0QWtyNy1uUXFtSTZDY0NhNkV4dmdRcEphNlhnUG4xem1RX21nR19BNkE5Rk92eUxzYUhxQndfX2pZMkM0cHFJYWdES2xuQmRsZFdFbExpemNtWndBZDJkbjBXM3Nydnc?oc=5",
       "category": "증시",
       "category_id": "stocks",
-      "source": "전남일보|진일보",
-      "published_at": "2027-01-01T00:07:00+09:00",
+      "source": "머니투데이",
+      "published_at": "2027-01-01T21:55:29+09:00",
       "verification": "headline_only"
     },
     {
@@ -125,6 +125,15 @@
       "verification": "headline_only"
     },
     {
+      "title": "경제 헤드라인(12/31): 이란 추가 공습 검토 보도와 미국 구리 관세로 유가·금리가 올랐지만, 원·달러 환율은 1,325.9원으로 내렸습니다 - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3VYV2V0dzU0NU52Wmx2NEh1c25jRnVaYXUzdXpnNkVjWUljZzU4TEFLVlRKaFh1cTd3X25HSE4wX2YzTnA1LWcxYmdtZ19uSGhBSnEtZkZKVkVyUXJNT1VKNG5FYXJaUURobXFvcHJ0VFduREQzU1JONm81VzQwUkhndFVhSEUwamJRY2hfV2NZSmxVaUFvRmNiaw?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "네이버 프리미엄콘텐츠",
+      "published_at": "2027-01-01T11:42:00+09:00",
+      "verification": "headline_only"
+    },
+    {
       "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\" - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXT0NKdWNVb1NoOVpjQTV0cWJEU0o3RGxBYy14Z1dkbnJKaDYzbHdDUUMtTTRxNi04dFJHZnJuNmtrTVFEOHpQNlU3a0lXNmV1eVVLckZTQUtpb00?oc=5",
       "category": "경제·민생",
@@ -134,12 +143,12 @@
       "verification": "headline_only"
     },
     {
-      "title": "경제 헤드라인(12/31): 이란 추가 공습 검토 보도와 미국 구리 관세로 유가·금리가 올랐지만, 원·달러 환율은 1,325.9원으로 내렸습니다 - 네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3VYV2V0dzU0NU52Wmx2NEh1c25jRnVaYXUzdXpnNkVjWUljZzU4TEFLVlRKaFh1cTd3X25HSE4wX2YzTnA1LWcxYmdtZ19uSGhBSnEtZkZKVkVyUXJNT1VKNG5FYXJaUURobXFvcHJ0VFduREQzU1JONm81VzQwUkhndFVhSEUwamJRY2hfV2NZSmxVaUFvRmNiaw?oc=5",
+      "title": "[심층]새해 경제 낙관은 이르다…수출 1조 달러에도 물가 올라 비상 - 뉴스피릿",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13aGVNT3BUUVpZbzhoSElGSDlLRFRhdUlkTGxfNTEtdmR5aERvbTRycG54Q0RrckJxR0lndmpQdVg5ZlIxVTJSbGpNX1pXU0VWUDZfdjVqa3BoUkJYMjc4NEhpSklvTzhMRVM4?oc=5",
       "category": "경제·민생",
       "category_id": "economy",
-      "source": "네이버 프리미엄콘텐츠",
-      "published_at": "2027-01-01T11:42:00+09:00",
+      "source": "뉴스피릿",
+      "published_at": "2027-01-01T20:36:41+09:00",
       "verification": "headline_only"
     },
     {
@@ -152,30 +161,12 @@
       "verification": "headline_only"
     },
     {
-      "title": "새해 금리·AI 불안 커지는데…‘이전 논란’에 발목 잡힌 경제 - 서울경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBaHNiOGZ2ZEthNXc5UkJyUTJ5bE81ZU5BdWFvYkk0ZnlfblpaU3dmTkVNZnZaX3N1OXMzQTA0bDNsRVV5ZUZpdzBkbFh3QTBfTVHSAVNBVV95cUxORWdETmFUX1g5Ty1jRlpwdzBLQzFOZm1hTFFDcHdJZFRlbER5OHpvbFZtb3FNOGxrYTdyYzZEaHdjdUxubFYtUm8tcGpuaHBRSExpaw?oc=5",
+      "title": "경제 헤드라인(1/1): 한국 수출이 사상 최대를 기록했지만 미국 관세 확대와 메모리 가격 둔화가 새해 부담으로 떠올랐습니다 - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQzVUZTRMYzc3LTZXUG1oekVpVmEzQ3lPRGs0bHVGUEdWZXM4b180UTBuR0ItNlFFUGRWaXk3eTUxZFJ1R0hzUnkzZkNfaU5lM1FFbll4UG41TFNSYzNGUUJ6UHBJeFVwYzVTWFRVRzc0RlZMbmJIR0lJcm9UU2otVl9QcGFMSzZSUzdLbEZjVkNocXRCQ2MxWkZqMA?oc=5",
       "category": "경제·민생",
       "category_id": "economy",
-      "source": "서울경제",
-      "published_at": "2027-01-01T13:00:05+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "한은 \"대내외 여건 따라 기준금리 인상 시기·속도 결정\" - 매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWUpUdE1BT0wwRGs2YnZFcFI2d1JnZjZGZzRoZ01SNXdJSUhBb2dxYnNNYVd2Mml0aHdfc3VLOG13cWxwRnB2TW5STXJKQ2NnUGc?oc=5",
-      "category": "경제·민생",
-      "category_id": "economy",
-      "source": "매일경제 마켓",
-      "published_at": "2027-01-01T04:09:46+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "경기 이런데…커져만 가는 ‘금리인상 압력’ - 중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmaXRnMDZWOGtzS2lVem9SSU5hNmEwN1dyM0l1ZktwSkFpR3pnOVFyNy0wYlNqOGRBNVZHUWU1azZBZmpmQzVzSUgtZXNjM0R5cFExUDJ3?oc=5",
-      "category": "경제·민생",
-      "category_id": "economy",
-      "source": "중앙일보",
-      "published_at": "2027-01-01T00:01:00+09:00",
+      "source": "네이버 프리미엄콘텐츠",
+      "published_at": "2027-01-01T21:11:00+09:00",
       "verification": "headline_only"
     },
     {
@@ -197,15 +188,6 @@
       "verification": "headline_only"
     },
     {
-      "title": "[마켓 뷰] 외국인 돌아와야 코스피 다시 뛴다…2027년 증시, AI 수익화·반도체가 승부처 - https://www.moneystorm.kr/",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRUN2amZTQll5QTBDUGpVUmQ2QVZCUWdFZ0llUFg0SlVMOVJEeVNGUV9BZ0VqODNHUEpqXzFaRVdtZWVNVFA0NzBhUEJ2MEozQnRXeG1tSnh6MjlDTFRaYnFCb0ctYjdQUlVR?oc=5",
-      "category": "경제·민생",
-      "category_id": "economy",
-      "source": "https://www.moneystorm.kr/",
-      "published_at": "2027-01-01T10:53:20+09:00",
-      "verification": "headline_only"
-    },
-    {
       "title": "혁신·재정이 이끄는 2027 한국경제 성장…'체감경기 괴리'↑ - 파이낸셜포스트",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLdjYyaldmRVktdmpXS0FKN1VLTFJubDZKYWVTV0IzYlBvYV9pUk5NLTdDajBrVXNYQnY0bkU2bjc1VTZOM1BEQWh2NlVNalp1dXVqX0l3SE9DTUhtSkhlTlJMZHFZa1ltMk91dG41YUtLZVBR?oc=5",
       "category": "경제·민생",
@@ -215,12 +197,39 @@
       "verification": "headline_only"
     },
     {
-      "title": "11년 만에 가장 센 달러…반도체 호황에 원화 8.5% ‘껑충’ - 한스경제",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GNjRSakwxNUhrcHBYa3lhUkU5LXJLWVZ3Rm00VDM4aGw0UEhXVmpkYU04NWpsSDNnaXZfWGM4WjEwblpYRUZRSnMtV3pVaTdyc0M0SnBUakdXOF9kYlFPS3VtSWtfbDFYMktjN29GMNIBb0FVX3lxTE5GNjRSakwxNUhrcHBYa3lhUkU5LXJLWVZ3Rm00VDM4aGw0UEhXVmpkYU04NWpsSDNnaXZfWGM4WjEwblpYRUZRSnMtV3pVaTdyc0M0SnBUakdXOF9kYlFPS3VtSWtfbDFYMktjN29GMA?oc=5",
+      "title": "새해 금리·AI 불안 커지는데…‘이전 논란’에 발목 잡힌 경제 - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBaHNiOGZ2ZEthNXc5UkJyUTJ5bE81ZU5BdWFvYkk0ZnlfblpaU3dmTkVNZnZaX3N1OXMzQTA0bDNsRVV5ZUZpdzBkbFh3QTBfTVHSAVNBVV95cUxORWdETmFUX1g5Ty1jRlpwdzBLQzFOZm1hTFFDcHdJZFRlbER5OHpvbFZtb3FNOGxrYTdyYzZEaHdjdUxubFYtUm8tcGpuaHBRSExpaw?oc=5",
       "category": "경제·민생",
       "category_id": "economy",
-      "source": "한스경제",
-      "published_at": "2027-01-01T14:32:54+09:00",
+      "source": "서울경제",
+      "published_at": "2027-01-01T13:00:05+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[경제 직썰] 수출 절반이 반도체…올해 성장률 전망 1.4%p 격차 - 직썰",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFSHZGU0U2R1BwQTJ2bWtabUJmMUpNZEpOdncxVjZhb0o1MTNGdFJHQllFWFBGTE5Ya0J5dlFXU2R1OHRmQXFvOU5QdkpTNHpvMmdsRlFsSks5VVBkZVRHelZWcXpwMTlT0gFsQVVfeXFMUHcyR1dZamxoV1pzRHJLcnBwbFhyNU5UeWZfNWtmTzJyTzhWbjAza3ZFeWcwVVlGVkFYRXJwS2NldHlWRUxsSjdwMDY5QjJuaURadDNScHViMjdsQkEzeGcweVJoQTNQQ2NUT2Rv?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "직썰",
+      "published_at": "2027-01-02T00:00:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "“달러는 1200원, 엔화는 700원대?”… 새해 환율 시장의 대변화 - 한국IT산업뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEcDg4b2puU01ucGpyMFlQcEpfVmdUZFpPYkppWjRWNzJhVjZrV2JNeU5CWjBjbkRjR1d6V1JadkRZQ2tOd0FIeWsxZVR0Zw?oc=5",
+      "category": "경제·민생",
+      "category_id": "economy",
+      "source": "한국IT산업뉴스",
+      "published_at": "2027-01-01T23:10:06+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "46% \"美·中과 고르게 협력하는 외교 펼쳐야\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQem1NTWJEdEpTQXlrMElKYVhPNUNKd0dCUzN2UTF3YldMRXV3OVQwV25JUFltMnQ2YnJrUWVIN1gtYlN6aVZTNnVnNGJWaXlMa1l6UnpFZlNZenZnejYxYTFqemwwck5Za3lSOXdJSUxadk5HWVhfYTBDMlFXWXJIXzRiWFdwUGZBeXAw?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "조선일보",
+      "published_at": "2027-01-02T00:53:00+09:00",
       "verification": "headline_only"
     },
     {
@@ -251,6 +260,15 @@
       "verification": "headline_only"
     },
     {
+      "title": "(최인식 AI경영이야기) 한국·일본, 나토 20조 방산시장 격돌…승부는 무기가 아닌 국가 신뢰다 - 한국소통저널",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hUnpJV1dmalN1dUw1OUlTWWNUVkdubUVDSUNOdWdEYXptZUVtaTNDVGwtTmV5UE5SRm81SmdSRVIzd0tmZmdaaExSSlZsRDFyc0tGMUt6eFlfYlpGYjRwSjF3MTNPTVJP?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "한국소통저널",
+      "published_at": "2027-01-01T22:53:18+09:00",
+      "verification": "headline_only"
+    },
+    {
       "title": "장동혁 \"2027년 회복의 해…정권 심판이 출발점\" - 국제뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPM1NDeU1QOHhxOENMNUs4UEpRWEstRHpfZ2t5Q2xYcmVYVjNMU3JKZENON2dFRVJfQnFVZFV2ejRtOThkejhlaEFjd280ZTh0UFB5enZTaEFNa2QwMDg2Y3pPdVBEUjBQSndVSlFn?oc=5",
       "category": "정치·안보",
@@ -269,21 +287,21 @@
       "verification": "headline_only"
     },
     {
+      "title": "\"북핵 위협 느껴\" 75% \"한국도 핵 가져야\" 74% - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR2ZUTW85MHRrUmRKU1ZfMDQ5aG5vYnlGMEcwUXJkbWNOaWdGb2pRNmhmdVZDRzZQQnZBZWZzMjVrc3FFTTZZcGhzR3g3cm1oWXBGOExZR2dsc20zMGRwc09YQ0xJYURrVklZWFVNVWIwSUdVLXdfdVRLRDJQNEdpUHh5NWlLUFI0ZTN3?oc=5",
+      "category": "정치·안보",
+      "category_id": "politics",
+      "source": "조선일보",
+      "published_at": "2027-01-02T00:57:00+09:00",
+      "verification": "headline_only"
+    },
+    {
       "title": "李 신년사, 작년엔 없던 '양극화' 9번 등장… \"사회적 재난, 모든 역량 투입\" - 한국일보",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZdHp2eE80V3ZxREsyQnZ2VEwxWmMxUm9WWlhiUXZDbWxnUWNHbmowWFNwMUNadFFhT253bHA3ajZYNENJck5VcWxBTDVuUFpWaGpMWkdKQzhMLVJPY1h4VkQ4NkQyS3RZVmlqLWln0gFzQVVfeXFMTXRzNlZBRkdFOWh3RFVTTjBmMEFoMkJRcVZWakFfNmtuUGZXM3AwNzhSNnVnMGRMRm9OTHFsZ2ZmNWd2bWplU3pEXzhfTkpITms0SDhzQktRLWZWc3dnZERIa1hrT0x5ekJqMndVcFJlX2plMA?oc=5",
       "category": "정치·안보",
       "category_id": "politics",
       "source": "한국일보",
       "published_at": "2027-01-01T05:00:00+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "트럼프, 캐나다 車관세 35%로 인상… \"한국도 막대한 흑자국\" - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTHRtQkE1V3hwdzNqS3JNWEhWbnZsZW5LXzdNdFNlc2VyU1R4VGxFNGNtSjNEY2hEVXNWR19kRlltX1VuYzZXZGRObDg4SzdsQUdvU24zSk45NXBQNmNRazc2TnBtOWcybTJzdlVxSUdFR18xaXE4M3RlVGQyaFAyZV9nTXA?oc=5",
-      "category": "정치·안보",
-      "category_id": "politics",
-      "source": "조선일보",
-      "published_at": "2027-01-01T08:58:23+09:00",
       "verification": "headline_only"
     },
     {
@@ -314,24 +332,6 @@
       "verification": "headline_only"
     },
     {
-      "title": "[신년사] 이재명 대통령 “이제부터 민생 역전의 시간”…양극화 완화에 총력 - 더파워",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KdU1oNUxxTlpNOEpxNTZXMFpQWFpOZmVDUzhCX0VoNGhNZUVvejBJOWJTcUhRSjFGanNscVNiMGUxU21FaDNQb3BiSTA0WUV3dFdYUzQyTk9wRUs3RFVKXzlaMThIRDc1NHBRc2tkOGQ2Tm1WeWFSQk5DQTlIdw?oc=5",
-      "category": "정치·안보",
-      "category_id": "politics",
-      "source": "더파워",
-      "published_at": "2027-01-01T12:18:34+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "[칼럼] 한국이 맞는 세 번째 정미년 - 노컷뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ub0NIOHFvTFJrR1VxOG9XcEt2UFhLNGY5YkN4LTJZS3BTajdoS3ZHdEJma3hfa0J2Z25mQ284S2Fyb3lZR29GeHhSQk1aREt0ajNoXw?oc=5",
-      "category": "정치·안보",
-      "category_id": "politics",
-      "source": "노컷뉴스",
-      "published_at": "2027-01-01T05:25:00+09:00",
-      "verification": "headline_only"
-    },
-    {
       "title": "행복 인문학 센터, 2027년 세계경제와 정치지형을 예측하고 해법을 제시하다 - 국민기자뉴스",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95RnVzc0E0ZEtvQ1NrWTN1M1I4Tkh2cFdtQ203eHhCeGlkVVlzbUxobkUwZk1ZbVdtQ0tOVW1QRko2cTViVl9hVG53bjFkRktRVFNKMWtSRDVCSlNnd3U0Q3RzY9IBZ0FVX3lxTE5idDBRYVdrYV9NVTJNWG05S21Pb2pKMXNPVjRfMmRxUW1LT1pHU2ZWalV4aFpHM2dXYWM4OXZmbkxHY0JfaVF3M3hLR3hnVkVUV1Nuck9fQi1za3BDSTZBX1JSU3VWUzQ?oc=5",
       "category": "국제",
@@ -341,48 +341,21 @@
       "verification": "headline_only"
     },
     {
-      "title": "[경제] 中, 2026년 탄소배출권 거래액 5조원 육박...역대 최대 - 서울뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HbFJ5S3RzYi1iempxaEdfWXpOczg5U0hWZVNzenpOTF9tZnFXUmRFbmxFT1E4TlllN3FuZXVQU2ZwaWlqdGhPTk93VF9OS2kwaXA2LThlZ2hDcHhsUzNzYVV0eXhBUGRWTl9iQg?oc=5",
-      "category": "국제",
-      "category_id": "global",
-      "source": "서울뉴스통신",
-      "published_at": "2027-01-01T16:30:34+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "'액션 페이퍼토이' 개발자, 박재모 한국캐릭터협회장 별세 - 한국일보",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDUWluVnhxUzRYd1BBRmlnX0UwSWsweFRhZXdUNDVXSkcweGI5eEVncEVnbjktRzlvV2lWSlJhaFpoNzk3dVBxd1A1NWotUGY1Um9ZNmtOV2N2Zkd2aXBBeE13WkNzYUkzSFhNc0p30gFzQVVfeXFMUEVHUkxjWkRkSWlCT21TVjl1UkVzUjlJZUxOdnFTUkJZNUNzcFNIeWJhNEpkVTRQZVJJNmZJcGEwN29iR29MZGxuRFlxaC1rQjJwcmRCcVhnY044RUZfTHN3cmc4c0IxdWUzY2dCeExvNDFTcw?oc=5",
+      "title": "중국차 美판매 금지법에… 中 \"강력한 보복 조치 발표할 것\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YT19obU45ekV0eEpqcExVNnEwWVlrTEFOQWVETWpTT0RpNF9jS3RCdE5kQTRNMEJkbXFGOUZoNmpNaVFuQWdEV3hZd1FwMm53VjM3UmpYeTJVeF9Ral90X2hxZl9KNVpKS29pYlVB0gFzQVVfeXFMUEh5WWJmbGtXYi1McEZGQmV6MVl6RmViVF9tOXl3M05qeVhuUE1zeGdSdDZ6cXd5UlM2WVA5M2ZmeHgxMDA3dkJ6SHR6U2pUd2pDMEZPM2M3RlRYRXJPUElMektnRjh2dWROODVYTlR3bTkyaw?oc=5",
       "category": "국제",
       "category_id": "global",
       "source": "한국일보",
-      "published_at": "2027-01-01T14:24:00+09:00",
+      "published_at": "2027-01-01T18:39:00+09:00",
       "verification": "headline_only"
     },
     {
-      "title": "[김원득의 국제정치논단 ④] 트럼프는 세계경제를 어디까지 망가뜨릴 것인가 - 뉴스N연합",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1rNUdacTVZRGdnUlRITWpNNnQzUUR6dW9vLXVUV182MGJnejBoTC1ja2lBWXNEeXR1R2loSDd4SDBwblRuVVk3LUxn?oc=5",
+      "title": "BYD마저 제동…판매 성장 6년 만에 최저 - OBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtalQxeG1jNlBLbThuNVItUzI0c1NBdGZ2VHJ4bUNWdUxTWm1BeDViYzVFNDM2QlF5WVRxbDB0SmFPVlNteFJCdEZMLVNZMTZnZTY1b0ZFTUZPYUpmdjUwd0drSUs2dTRxOEE?oc=5",
       "category": "국제",
       "category_id": "global",
-      "source": "뉴스N연합",
-      "published_at": "2027-01-01T07:12:00+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "이 대통령, 성장 과실 나누는 경제로…양극화 해소 총력 - 팩트인뉴스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZcGFUM2JWUnVmanFCVHF6NFRHZEtxMGdwaWJiZm11dXVYODhSaU9sRlR3NXJjY0l4blJmRWtnMllfMFdTekEycGgtM3Jvenp5ZGQ2ZHljWFk1TTZPdDAzZU5yS3V4SmN4dU1renYxbU3SAXRBVV95cUxPbEhtcEwtTmtpbXB3YzJaM0swNnlSSEVNMl9ZRHdQYnBRek1mdGdCcHBwdHlOYXNQVi1mcGdva3dicW9vS2RZSWpQallJWVZaRkY3aUFreGJ2Rnd6ekZMQnhyUGV1aXl0V0RvMGFsZEtlcHVOZQ?oc=5",
-      "category": "국제",
-      "category_id": "global",
-      "source": "팩트인뉴스",
-      "published_at": "2027-01-01T10:23:47+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "문재인, 김민석에 \"경제 성과 당내 분란에 묻혀 안타깝다\" - 아이뉴스24",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBrTHo2TXZaa2VOZTI0ejJTMmdMdmlmMUdPWGIxd203YkRpOTZIbUF2VHA5WGdKQkNYRHNhLUo2U2djcWI0WnFsVDFRME4?oc=5",
-      "category": "국제",
-      "category_id": "global",
-      "source": "아이뉴스24",
-      "published_at": "2027-01-01T18:10:10+09:00",
+      "source": "OBC 뉴스",
+      "published_at": "2027-01-01T22:10:16+09:00",
       "verification": "headline_only"
     },
     {
@@ -395,6 +368,51 @@
       "verification": "headline_only"
     },
     {
+      "title": "문재인, 민주당에 당내 단결 주문…경제 성과 분란에 묻혀 - 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvQm1wY05LeWdiS1NUM093NWZacWZjc1RPSjBFYkQzT1UxYW45RzBKR1hnV0k2anZXNzdyS2ZBT09iZnl5bzgtMnoxLU56NTFZbjBzVWh0bU1pcGlMVFkxbTl6MFpNOWJKeEI0b3J3?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "국제뉴스",
+      "published_at": "2027-01-02T01:00:50+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[김원득의 국제정치논단 ④] 트럼프는 세계경제를 어디까지 망가뜨릴 것인가 - 뉴스N연합",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1rNUdacTVZRGdnUlRITWpNNnQzUUR6dW9vLXVUV182MGJnejBoTC1ja2lBWXNEeXR1R2loSDd4SDBwblRuVVk3LUxn?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "뉴스N연합",
+      "published_at": "2027-01-01T07:12:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "문재인, 김민석에 \"경제 성과 당내 분란에 묻혀 안타깝다\" - 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBrTHo2TXZaa2VOZTI0ejJTMmdMdmlmMUdPWGIxd203YkRpOTZIbUF2VHA5WGdKQkNYRHNhLUo2U2djcWI0WnFsVDFRME4?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "아이뉴스24",
+      "published_at": "2027-01-01T18:10:10+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[신년기획] 인공지능이 내다본 2027년 올해 세계에는 어떤 일이 벌어질까? - 사회적경제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBZaHpmenYyVG1HRzRyejNRTzBHbXA2bkQwT0JXWFRYTjN0eWd5SjJKZy1JNGZEVHZNQ1lfRUQxRQ?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "사회적경제뉴스",
+      "published_at": "2027-01-01T14:59:00+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "[경제] 中, 2026년 탄소배출권 거래액 5조원 육박...역대 최대 - 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HbFJ5S3RzYi1iempxaEdfWXpOczg5U0hWZVNzenpOTF9tZnFXUmRFbmxFT1E4TlllN3FuZXVQU2ZwaWlqdGhPTk93VF9OS2kwaXA2LThlZ2hDcHhsUzNzYVV0eXhBUGRWTl9iQg?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "서울뉴스통신",
+      "published_at": "2027-01-01T16:30:34+09:00",
+      "verification": "headline_only"
+    },
+    {
       "title": "박홍근 \"양극화 완화에 역량 쏟아야… 다투는 사이 국민의 삶 밀려선 안돼\" - 한국일보",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DU1p5NjNaYWVRNVJ2aGd0T3A0YTVYTzhjZnNtM3lpeThlMjVtM3RLTHNQM2Z6R295bXl3SlNEdE95bno2M3BQbmUzelJjTV9fNUlLUGM3NmlLRVJWRjJpTFFPSVdKQ19Rbm5oN0530gFzQVVfeXFMTUZNYVdsNWhQamdRWC1ic29TQ1QxanV6bEU3Sm52LV9aYUY1YlN0cnF2VUp5WWJOWXdhR1VWVGdnQmZEMWRYaEhBV1BMZ01TYnoyM0hTRm4wOUdqbWE0WW13N0VXbFBpNE1POEc4ejMxbFhfNA?oc=5",
       "category": "국제",
@@ -404,39 +422,21 @@
       "verification": "headline_only"
     },
     {
-      "title": "[국제] 美 공격 속 혁명 승리 68주년 맞은 쿠바...라울 카스트로 \"하나로 단결해 모든 장애물 극복할 것\" - 서울뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSbWMzXzRobzkzeHpWQ09HWGRESFdKZDFqcGJ1NTc2ZUlKdkgxRWgyS196TzFfSDRoODQ3aVFSQkNoeU1ocmc0ZWNVeFVaV1pBUkt3c2JUZEphMmh5cXA0SDJkdXNZbTM4UjZV?oc=5",
-      "category": "국제",
-      "category_id": "global",
-      "source": "서울뉴스통신",
-      "published_at": "2027-01-01T16:02:15+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "문재인 \"당내 분란에 성과 묻혀 안타깝다\"... 김민석 \"리더십 발휘할 것\" - 한국일보",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XNW5rc3RPeHBza2JsQ3RrLVlGQTh2bk83WXFPbzBOTGJwR09UUGxYblZLZjVINGxVaW5lNXB1OWpZbjM2VEtLODljeEN2cUR2ZkhvbHhCNU5FLU95dER3OWw3NzdPUjZGZ0JYTEFR0gFzQVVfeXFMTTB4WDlQUmk5ZHpFUEloUHh1cDNPazlYUlVVTmhRN1E1NkZXTTJXV01FTnNiQ0JXZ2ZWWHVJYlpMcFRDSjVFZWpmcDl3OEFRMzdYUUJfQzVnc3h3dTg1bzljQ1RWQXpjSUEyZDNaQ3B0S1A2aw?oc=5",
-      "category": "국제",
-      "category_id": "global",
-      "source": "한국일보",
-      "published_at": "2027-01-01T17:27:00+09:00",
-      "verification": "headline_only"
-    },
-    {
-      "title": "[경제] 신정 연휴 中 철도 이용객 7천800만 명 예상...1월 1일 절정 - 서울뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YZ0VmY2ZiQ3BOQzZRaHBkRThZc29mWnlwU1RQaXhBR1hwX1ZueEFlNzZ1R1ZzQWI5aDFVeXd4OTJkSnRQVXN1cGZuTEI3emJoQmhvUF84aXdPRG5fUTRyaUVCSjBjYkRadzVLQw?oc=5",
-      "category": "국제",
-      "category_id": "global",
-      "source": "서울뉴스통신",
-      "published_at": "2027-01-01T14:54:32+09:00",
-      "verification": "headline_only"
-    },
-    {
       "title": "[경제] 호주 펫푸드 기업 \"RCEP이 수출길 열어...美 관세 불확실성 속 무역 안정성 높여\" - 서울뉴스통신",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vd1F1eTZDZ1VJUldxckhiTGVfUzBWeUpMOXBlb1pwcVhKYXo3eFlyR1c5VWNlSjJpcThEVkhCUlNxQklGTS02M3h2VDZ1ZFo4bjhKMFhKMmFBTHZmc0syQ2RROXU5dl9XME1B?oc=5",
       "category": "국제",
       "category_id": "global",
       "source": "서울뉴스통신",
       "published_at": "2027-01-01T11:10:03+09:00",
+      "verification": "headline_only"
+    },
+    {
+      "title": "'액션 페이퍼토이' 개발자, 박재모 한국캐릭터협회장 별세 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDUWluVnhxUzRYd1BBRmlnX0UwSWsweFRhZXdUNDVXSkcweGI5eEVncEVnbjktRzlvV2lWSlJhaFpoNzk3dVBxd1A1NWotUGY1Um9ZNmtOV2N2Zkd2aXBBeE13WkNzYUkzSFhNc0p30gFzQVVfeXFMUEVHUkxjWkRkSWlCT21TVjl1UkVzUjlJZUxOdnFTUkJZNUNzcFNIeWJhNEpkVTRQZVJJNmZJcGEwN29iR29MZGxuRFlxaC1rQjJwcmRCcVhnY044RUZfTHN3cmc4c0IxdWUzY2dCeExvNDFTcw?oc=5",
+      "category": "국제",
+      "category_id": "global",
+      "source": "한국일보",
+      "published_at": "2027-01-01T14:24:00+09:00",
       "verification": "headline_only"
     }
   ]
